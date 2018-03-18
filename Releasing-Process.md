@@ -1,6 +1,4 @@
-# Documentation on how to release new version
-
-## Create a new major/minor release
+# Create a new major/minor release
 1. Create a new "rel-x.y" branch from "master"
 2. On "master" bump the version in `pom.xml` to "x.(y+1).0-SNAPSHOT".
 3. On "rel-x.y" bump the version in `pom.xml` to "x.y.0"
@@ -8,7 +6,7 @@
 5. Create a [new release in github](https://github.com/promregator/promregator/releases/new) with reference to the current "rel-x.y" branch.
 6. On "rel-x.y" bump the version in `pom.xml` to "x.y.1-SNAPSHOT".
 
-## Create a new patch version release
+# Create a new patch version release
 It is assumed that the version in `pom.xml` on the corresponding `rel-x.y` branch is called `x.y.z-SNAPSHOT` *right now*.
 
 1. On "rel-x.y" bump the version in `pom.xml` to `x.y.z`.
