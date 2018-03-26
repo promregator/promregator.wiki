@@ -1,0 +1,18 @@
+# For 0.2.0
+
+This is release vX.Y.Z of promregator. With this release the following changes are provided:
+
+## Must-Know Information
+none
+
+## Good-To-Know Information / New Features
+* Promregator now supports the new **Single Target Scraping Mode** (see also the new [documentation page](https://github.com/promregator/promregator/blob/master/docs/documentation.md)). It allows to return back the control of scraping to Prometheus itself. Note though, that the current mode (Single Endpoint Scraping Mode) still is the recommended one.
+
+## Bug fixes
+none
+
+## Delivery
+This release of Promregator is delivered via the following channels:
+
+1. via jar-binary package (see attached)
+2. via Docker container available at https://hub.docker.com/r/promregator/promregator/
