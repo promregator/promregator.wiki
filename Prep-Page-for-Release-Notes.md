@@ -1,6 +1,6 @@
 # For 0.2.0
 
-This is release vX.Y.Z of promregator. With this release the following changes are provided:
+This is release v0.2.0 of promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
