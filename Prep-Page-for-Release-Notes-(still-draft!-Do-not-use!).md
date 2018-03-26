@@ -7,6 +7,7 @@ none
 
 ## Good-To-Know Information / New Features
 * Promregator now supports the new **Single Target Scraping Mode** (see also the new [documentation page](https://github.com/promregator/promregator/blob/master/docs/documentation.md)). It allows to return back the control of scraping to Prometheus itself. Note though, that the current mode (Single Endpoint Scraping Mode) still is the recommended one.
+* Promregator now supports inbound authentication using HTTP Basic Auth (issue [#17](https://github.com/promregator/promregator/issues/17)). The configuration documentation has been adjusted accordingly. 
 
 ## Bug fixes
 none
