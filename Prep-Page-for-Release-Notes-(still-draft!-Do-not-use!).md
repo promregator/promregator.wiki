@@ -10,7 +10,7 @@ none
 * Promregator now supports inbound authentication using HTTP Basic Auth (issue [#17](https://github.com/promregator/promregator/issues/17)). The configuration documentation has been adjusted accordingly. 
 
 ## Bug fixes
-none
+* Limitation that `cf.proxyHost` may not have contained a hostname (but only an IP address) is fixed by a workaround (the underlying library still is broken).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
