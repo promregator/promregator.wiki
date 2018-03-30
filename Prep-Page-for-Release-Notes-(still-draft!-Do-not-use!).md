@@ -9,7 +9,8 @@ none
 none
 
 ## Bug fixes
-none
+* Made error handling when no org/space/application could be discovered a little more robust (based on feedback provided in [issue #36](https://github.com/promregator/promregator/issues/36))
+* Reverting back from V3 API of Org, Spaces and Applications back to V2 APi variant to support nullified `updatedAt` for legacy entities (see also [issue #36](https://github.com/promregator/promregator/issues/36))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
