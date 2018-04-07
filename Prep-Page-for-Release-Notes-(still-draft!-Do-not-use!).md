@@ -11,6 +11,7 @@ none
 ## Bug fixes
 * Made error handling when no org/space/application could be discovered a little more robust (based on feedback provided in [issue #36](https://github.com/promregator/promregator/issues/36))
 * Reverting back from V3 API of Org, Spaces and Applications back to V2 APi variant to support nullified `updatedAt` for legacy entities (see also [issue #36](https://github.com/promregator/promregator/issues/36)). The correction is also available with v0.2.1 (downported)
+* Fixed misconfiguration in logging facilities, which prevented that most of the logs could be written to the console.
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
