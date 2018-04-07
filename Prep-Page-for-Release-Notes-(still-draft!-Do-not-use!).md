@@ -6,7 +6,7 @@ This is release v0.3.0 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-* Support for micrometer-generated metrics added, which provide a metric sample which ends with `_max`.
+* Support for micrometer-generated metrics added, which may provide a metric sample ending with `_max`.
 
 ## Bug fixes
 * Made error handling when no org/space/application could be discovered a little more robust (based on feedback provided in [issue #36](https://github.com/promregator/promregator/issues/36))
