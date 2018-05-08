@@ -6,7 +6,7 @@ This is release v0.4.0 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-none
+* New metric `promregator_request_size` exposed, which provides information about the size of the scraping document retrieved from targets.
 
 ## Bug fixes
 none
