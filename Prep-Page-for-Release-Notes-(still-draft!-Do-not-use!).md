@@ -9,7 +9,7 @@ none
 * New metric `promregator_request_size` exposed, which provides information about the size of the scraping document retrieved from targets.
 
 ## Bug fixes
-none
+* Fixed error message by Prometheus due to `promregator_scrape_duration_seconds` not having label values, if running in Single Target Scraping mode (see issue [#52](https://github.com/promregator/promregator/issues/52)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
