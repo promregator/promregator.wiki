@@ -7,6 +7,7 @@ none
 
 ## Good-To-Know Information / New Features
 * New metric `promregator_request_size` exposed, which provides information about the size of the scraping document retrieved from targets.
+*  Labels containing a closing curly bracket are supported now (see PR [#55](https://github.com/promregator/promregator/pull/55))
 
 ## Bug fixes
 * Fixed error message by Prometheus due to `promregator_scrape_duration_seconds` not having label values, if running in Single Target Scraping mode (see issue [#52](https://github.com/promregator/promregator/issues/52)).
