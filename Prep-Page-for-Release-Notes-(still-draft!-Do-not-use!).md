@@ -13,6 +13,7 @@ none
 * Fixed error message by Prometheus due to `promregator_scrape_duration_seconds` not having label values, if running in Single Target Scraping mode (see issue [#52](https://github.com/promregator/promregator/issues/52)).
 * Labels containing a closing curly bracket are now passed properly through Promregator (see PR [#55](https://github.com/promregator/promregator/pull/55)).
 * Catalina's Session Cache is disabled to avoid unnecessary memory consumption (see also issue [#54](https://github.com/promregator/promregator/issues/54)).
+* Support for triggering major garbage collection periodically to prevent OutOfMemory dumps (see also issue [#54](https://github.com/promregator/promregator/issues/54)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
