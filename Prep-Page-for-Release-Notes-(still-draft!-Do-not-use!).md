@@ -20,3 +20,26 @@ This release of Promregator is delivered via the following channels:
 
 1. via jar-binary package (see attached)
 2. via Docker container available at https://hub.docker.com/r/promregator/promregator/
+
+
+
+
+# For 0.3.6 (Title: Version v0.3.6 Released)
+
+This is release v0.3.6 of Promregator. With this release the following changes are provided:
+
+## Must-Know Information
+none
+
+## Good-To-Know Information / New Features
+* Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57)) 
+
+## Bug fixes
+* Support for triggering major garbage collection periodically to prevent OutOfMemory dumps (see also issue [#54](https://github.com/promregator/promregator/issues/54)).
+* Reduce memory throughput by applying pre-filter mechanism on Application Instance Scanner (see also issue [#50](https://github.com/promregator/promregator/issues/50)).
+
+## Delivery
+This release of Promregator is delivered via the following channels:
+
+1. via jar-binary package (see attached)
+2. via Docker container available at https://hub.docker.com/r/promregator/promregator/
