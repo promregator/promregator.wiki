@@ -35,7 +35,6 @@ none
 * Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57)) 
 
 ## Bug fixes
-* Support for triggering major garbage collection periodically to prevent OutOfMemory dumps (see also issue [#54](https://github.com/promregator/promregator/issues/54)).
 * Reduce memory throughput by applying pre-filter mechanism on Application Instance Scanner (see also issue [#50](https://github.com/promregator/promregator/issues/50)).
 
 ## Delivery
