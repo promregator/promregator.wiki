@@ -7,7 +7,8 @@ none
 
 ## Good-To-Know Information / New Features
 * New metric `promregator_request_size` exposed, which provides information about the size of the scraping document retrieved from targets.
-* Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57)) 
+* Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57))
+* The metric `promregator_request_latency' is disabled by default now to prevent performance issues (memory throughput) (see also issue [#56](https://github.com/promregator/promregator/issues/56))
 
 ## Bug fixes
 * Fixed error message by Prometheus due to `promregator_scrape_duration_seconds` not having label values, if running in Single Target Scraping mode (see issue [#52](https://github.com/promregator/promregator/issues/52)).
@@ -33,6 +34,7 @@ none
 
 ## Good-To-Know Information / New Features
 * Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57)) 
+* The metric `promregator_request_latency' is disabled by default now to prevent performance issues (memory throughput) (see also issue [#56](https://github.com/promregator/promregator/issues/56))
 
 ## Bug fixes
 * Reduce memory throughput by applying pre-filter mechanism on Application Instance Scanner (see also issue [#50](https://github.com/promregator/promregator/issues/50)).
