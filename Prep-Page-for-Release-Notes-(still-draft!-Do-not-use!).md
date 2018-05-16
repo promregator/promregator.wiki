@@ -7,7 +7,7 @@ none
 
 ## Good-To-Know Information / New Features
 * New metric `promregator_request_size` exposed, which provides information about the size of the scraping document retrieved from targets.
-
+* Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57)) 
 
 ## Bug fixes
 * Fixed error message by Prometheus due to `promregator_scrape_duration_seconds` not having label values, if running in Single Target Scraping mode (see issue [#52](https://github.com/promregator/promregator/issues/52)).
