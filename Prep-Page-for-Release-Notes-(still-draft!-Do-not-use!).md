@@ -10,7 +10,7 @@ none
 * Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57))
 * The metric `promregator_request_latency` is disabled by default now to prevent performance issues (memory throughput) (see also issue [#56](https://github.com/promregator/promregator/issues/56))
 * Caches can now be invalidated by sending HTTP requests to an endpoint. The endpoint can be configured to be auth-protected (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
-* Specifying the name of the application now is considered an optional parameter. By this you are able to select "all applications" within a give org/space (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
+* Specifying the name of the application now is considered an optional parameter. By this you are able to select "all applications" within a give org/space for scraping (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
 * The configuration option `cf.cache.timeout.resolver` has been added to allow specifying how long the result of the mapping between incomplete targets (e.g. the application name was not specified and thus all applications shall be scraped) and the list of effective targets shall be considered valid (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
 
 ## Bug fixes
