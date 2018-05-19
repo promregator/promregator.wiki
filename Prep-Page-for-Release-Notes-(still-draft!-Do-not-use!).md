@@ -12,6 +12,7 @@ none
 * Caches can now be invalidated by sending HTTP requests to an endpoint. The endpoint can be configured to be auth-protected (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
 * Specifying the name of the application now is considered an optional parameter. By this you are able to select "all applications" within a give org/space for scraping (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
 * The configuration option `cf.cache.timeout.resolver` has been added to allow specifying how long the result of the mapping between incomplete targets (e.g. the application name was not specified and thus all applications shall be scraped) and the list of effective targets shall be considered valid (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
+* Upgrading to Spring Boot 2.0.2 (esp. propagating security patches from upstream)
 
 ## Bug fixes
 * Fixed error message by Prometheus due to `promregator_scrape_duration_seconds` not having label values, if running in Single Target Scraping mode (see issue [#52](https://github.com/promregator/promregator/issues/52)).
