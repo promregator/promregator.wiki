@@ -15,6 +15,7 @@ none
 * The metric `promregator_request_latency` is disabled by default now to prevent performance issues (memory throughput) (see also issue [#56](https://github.com/promregator/promregator/issues/56))
 * The new option `promregator.reactor.debug` allows to set the reactor's framework into debugging mode to facilitate support activities (see also issue [#59](https://github.com/promregator/promregator/issues/59))
 * Improved logging support on errors while retrieving data from the Cloud Foundry platform (see also issue [#59](https://github.com/promregator/promregator/issues/59))
+* On a failed attempt to read data from the Cloud Foundry platform API host, automatically a second attempt is made. If the second attempt is ok, no error is indicated, thus making Promregator a little fault tolerant.
 * Upgrading to Spring Boot 2.0.2 (esp. propagating security patches from upstream)
 
 ## Bug fixes
