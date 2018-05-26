@@ -6,12 +6,13 @@ This is release v0.4.0 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
+* Specifying the name of the application now is considered an optional parameter. By this you are able to select "all applications" within a give org/space for scraping (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
+* Applications within a space may be selected based on a regular expression of the applications name. 
+* Caches can now be invalidated by sending HTTP requests to an endpoint. The endpoint can be configured to be auth-protected (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
+* The configuration option `cf.cache.timeout.resolver` has been added to allow specifying how long the result of the mapping between incomplete targets (e.g. the application name was not specified and thus all applications shall be scraped) and the list of effective targets shall be considered valid (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
 * New metric `promregator_request_size` exposed, which provides information about the size of the scraping document retrieved from targets.
 * Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57))
 * The metric `promregator_request_latency` is disabled by default now to prevent performance issues (memory throughput) (see also issue [#56](https://github.com/promregator/promregator/issues/56))
-* Caches can now be invalidated by sending HTTP requests to an endpoint. The endpoint can be configured to be auth-protected (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
-* Specifying the name of the application now is considered an optional parameter. By this you are able to select "all applications" within a give org/space for scraping (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
-* The configuration option `cf.cache.timeout.resolver` has been added to allow specifying how long the result of the mapping between incomplete targets (e.g. the application name was not specified and thus all applications shall be scraped) and the list of effective targets shall be considered valid (see also PR [#53](https://github.com/promregator/promregator/pull/53)).
 * The new option `promregator.reactor.debug` allows to set the reactor's framework into debugging mode to facilitate support activities (see also issue [#59](https://github.com/promregator/promregator/issues/59))
 * Improved logging support on errors while retrieving data from the Cloud Foundry platform (see also issue [#59](https://github.com/promregator/promregator/issues/59))
 * Upgrading to Spring Boot 2.0.2 (esp. propagating security patches from upstream)
