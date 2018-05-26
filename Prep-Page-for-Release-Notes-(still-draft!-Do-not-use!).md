@@ -31,21 +31,18 @@ This release of Promregator is delivered via the following channels:
 
 
 
-# For 0.3.6 (Title: Version v0.3.6 Released)
+# For 0.3.7 (Title: Version v0.3.7 Released)
 
-This is release v0.3.6 of Promregator. With this release the following changes are provided:
+This is release v0.3.7 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
 
 ## Good-To-Know Information / New Features
-* Extensive logging of Single Target Scraping Requests could cause clutter and performance issues; logging levels of log messages have been adjusted (changed from INFO to DEBUG, see also issue [#57](https://github.com/promregator/promregator/issues/57)) 
-* The metric `promregator_request_latency` is disabled by default now to prevent performance issues (memory throughput) (see also issue [#56](https://github.com/promregator/promregator/issues/56))
-* If running as pre-delivered docker container, the cgroup memory limits are being used for determining the heap memory limits (-Xms and -Xmx) (see also issue [#54](https://github.com/promregator/promregator/issues/54))
-* The new option `promregator.reactor.debug` allows to set the reactor's framework into debugging mode to facilitate support activities (see also issue [#59](https://github.com/promregator/promregator/issues/59))
+none
 
 ## Bug fixes
-* Reduce memory throughput by applying pre-filter mechanism on Application Instance Scanner (see also issue [#50](https://github.com/promregator/promregator/issues/50)).
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
