@@ -3,7 +3,7 @@ Operating Promregator version 0.4.0 or later, you receive the following error me
 
 > Not all targets could be scraped within the current promregator.endpoint.maxProcessingTime. Consider increasing promregator.endpoint.maxProcessingTime or promregator.endpoint.threads, but mind the implications.
 
-The message appear sporadically or even regularly.
+The message appears sporadically or even regularly.
 
 # Background / Root Cause
 
