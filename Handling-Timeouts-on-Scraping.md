@@ -18,6 +18,8 @@ The error message above indicates that one (or several) threads have passed beyo
 
 # Solution
 
+For a first brief analysis, you may use the metric `promregator_scrape_duration_seconds` to determine how long the scraping requests took in total.
+
 Depending on the root cause there may be multiple possible solutions:
 
 1. If you encounter the error message only very sporadically, then it is likely that only a very low number of targets sometimes are not able to answer the scraping requests in a timely manner. Usually, this then can be ignored without further risk.
