@@ -2,7 +2,7 @@
 1. Create a new "rel-x.y" branch from "master"
 2. On "master" bump the version in `pom.xml` to "x.(y+1).0-SNAPSHOT".
 3. On "rel-x.y" bump the version in `pom.xml` to "x.y.0"
-4. Run the CI Job. It will automatically create a new Docker image; the release file is attached as "archive" to the build
+4. Run the CI Job for "rel-x.y". It will automatically create a new Docker image; the release file is attached as "archive" to the build
 5. Create a [new release in github](https://github.com/promregator/promregator/releases/new) with reference to the current "rel-x.y" branch. All tags created **must** start with "v". The version number released then is followed (e.g. "v1.2.3"). Title has the format "Version vx.y.z Released". Use the template for release notes below. Alternatively, you may also use the content at the [prep page](https://github.com/promregator/promregator/wiki/Prep-Page-for-Release-Notes-(still-draft!-Do-not-use!)) if that is maintained.
 6. On "rel-x.y" bump the version in `pom.xml` to "x.y.1-SNAPSHOT".
 
