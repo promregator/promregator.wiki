@@ -5,3 +5,4 @@ The official documentation is part of the main shipment and available at the [us
 
 Main pages:
 * [Releasing Process](Release-Process)
+* [Official Public Key of Promregator](Official-Public-Key-of-Promregator)
