@@ -1,3 +1,26 @@
+# For 0.5.0 (Title: Version v0.5.0 Released)
+
+This is release v0.5.0 of Promregator. With this release the following changes are provided:
+
+## Must-Know Information
+none
+
+## Good-To-Know Information / New Features
+* Support for private domains; also improves performance of discovery (see also [issue #64](https://github.com/promregator/promregator/issues/64))
+
+## Bug fixes
+* Improving error handling in case of invalid responses by the CF Cloud Controller or if the answer on metadata does not contain values as expected (see also [issue #65](https://github.com/promregator/promregator/issues/65))
+
+## Delivery
+This release of Promregator is delivered via the following channels:
+
+1. via jar-binary package (see attached)
+2. via Docker container available at https://hub.docker.com/r/promregator/promregator/
+
+You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
+
+
+
 # For 0.4.1 (Title: Version v0.4.1 Released)
 
 This is release v0.4.1 of Promregator. With this release the following changes are provided:
