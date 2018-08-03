@@ -7,6 +7,7 @@ none
 
 ## Good-To-Know Information / New Features
 * Support for private domains; also improves performance of discovery (see also [issue #64](https://github.com/promregator/promregator/issues/64))
+* The error message in case of timeouts during the discovery phase has been improved (see also [issue #67](https://github.com/promregator/promregator/issues/67))
 
 ## Bug fixes
 * Improving error handling in case of invalid responses by the CF Cloud Controller or if the answer on metadata does not contain values as expected (see also [issue #65](https://github.com/promregator/promregator/issues/65))
