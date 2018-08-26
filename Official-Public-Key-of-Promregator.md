@@ -1,7 +1,7 @@
 Currently, the official public key file that is being used for
 
 * material you want to send in to the team, and
-* for signing new releases
+* signing new releases
 
 is:
 
