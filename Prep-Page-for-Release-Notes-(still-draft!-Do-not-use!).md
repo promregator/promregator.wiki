@@ -3,9 +3,12 @@
 This is release v0.5.0 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
-* [!! TO BE VERIFIED !!] The configuration options `cf.request.timeout.routeMapping`, `cf.request.timeout.route`, `cf.request.timeout.sharedDomain`, `cf.request.timeout.process` became obsolete. If you used one of them, you have to check the impact on your scraping. Consider to use option `cf.request.timeout.appSummary` instead. For details refer to the configuration options documentation. 
+* The configuration options `cf.request.timeout.routeMapping`, `cf.request.timeout.route`, `cf.request.timeout.sharedDomain`, `cf.request.timeout.process` became obsolete. If you used one of them, you have to check the impact on your scraping. Consider to use option `cf.request.timeout.appSummary` instead. For details refer to the configuration options documentation. 
 
    Reason for this change is caused by necessary double maintenance of [issue #67](https://github.com/promregator/promregator/issues/67).
+* The configuration options `promregator.endpoint.threads` and `promregator.endpoint.maxProcessingTime` have been deprecated in favor of `promregator.scraping.threads` and `promregator.scraping.maxProcessingTime` respectively. If you have sent one of them, you will receive a warning in the logs, which requests you to change the name in your configuration. 
+
+   Reason for this change is caused by a possible misunderstanding of the meaning of the option (see also [issue #70](https://github.com/promregator/promregator/issues/70)).
 
 ## Good-To-Know Information / New Features
 * Support for private domains; also improves performance of discovery (see also [issue #64](https://github.com/promregator/promregator/issues/64))
@@ -32,7 +35,7 @@ This is release v0.4.1 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-* [!! TO BE VERIFIED !!] Timeout duration for requests sent to the Cloud Foundry platform can be configured if necessary (see also [issue #67](https://github.com/promregator/promregator/issues/67)). This may help in case you see log messages like `java.util.concurrent.TimeoutException: Did not observe any item or terminal signal within 2500ms (and no fallback has been configured)`.
+* Timeout duration for requests sent to the Cloud Foundry platform can be configured if necessary (see also [issue #67](https://github.com/promregator/promregator/issues/67)). This may help in case you see log messages like `java.util.concurrent.TimeoutException: Did not observe any item or terminal signal within 2500ms (and no fallback has been configured)`.
 
 ## Bug fixes
 none
