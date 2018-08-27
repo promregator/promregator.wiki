@@ -35,7 +35,7 @@ This is release v0.4.1 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-* Timeout duration for requests sent to the Cloud Foundry platform can be configured if necessary (see also [issue #67](https://github.com/promregator/promregator/issues/67)). This may help in case you see log messages like `java.util.concurrent.TimeoutException: Did not observe any item or terminal signal within 2500ms (and no fallback has been configured)`.
+* [ !! TO BE VERIFIED !! ] Timeout duration for requests sent to the Cloud Foundry platform can be configured if necessary (see also [issue #67](https://github.com/promregator/promregator/issues/67)). This may help in case you see log messages like `java.util.concurrent.TimeoutException: Did not observe any item or terminal signal within 2500ms (and no fallback has been configured)`.
 
 ## Bug fixes
 none
