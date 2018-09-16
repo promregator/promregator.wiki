@@ -28,18 +28,18 @@ You may verify the consistency of your download using the hash values/checksums 
 
 
 
-# For 0.4.1 (Title: Version v0.4.1 Released)
+# For 0.4.2 (Title: Version v0.4.2 Released)
 
-This is release v0.4.1 of Promregator. With this release the following changes are provided:
+This is release v0.4.2 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
 
 ## Good-To-Know Information / New Features
-* [ !! TO BE VERIFIED !! ] Timeout duration for requests sent to the Cloud Foundry platform can be configured if necessary (see also [issue #67](https://github.com/promregator/promregator/issues/67)). This may help in case you see log messages like `java.util.concurrent.TimeoutException: Did not observe any item or terminal signal within 2500ms (and no fallback has been configured)`.
+none
 
 ## Bug fixes
-* Metrics received, which do not have any `# HELP` line, may cause a NullPointerException; fixed by adding an empty help string (see also [issue #73](https://github.com/promregator/promregator/issues/73))
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
