@@ -16,6 +16,7 @@ This is release v0.5.0 of Promregator. With this release the following changes a
 
 ## Bug fixes
 * Improving error handling in case of invalid responses by the CF Cloud Controller or if the answer on metadata does not contain values as expected (see also [issue #65](https://github.com/promregator/promregator/issues/65))
+* Metrics received, which do not have any `# HELP` line, may cause a NullPointerException; fixed by adding an empty help string (see also [issue #73](https://github.com/promregator/promregator/issues/73))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -38,7 +39,7 @@ none
 * [ !! TO BE VERIFIED !! ] Timeout duration for requests sent to the Cloud Foundry platform can be configured if necessary (see also [issue #67](https://github.com/promregator/promregator/issues/67)). This may help in case you see log messages like `java.util.concurrent.TimeoutException: Did not observe any item or terminal signal within 2500ms (and no fallback has been configured)`.
 
 ## Bug fixes
-none
+* Metrics received, which do not have any `# HELP` line, may cause a NullPointerException; fixed by adding an empty help string (see also [issue #73](https://github.com/promregator/promregator/issues/73))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
