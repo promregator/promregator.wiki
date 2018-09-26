@@ -18,6 +18,7 @@ This is release v0.5.0 of Promregator. With this release the following changes a
 ## Bug fixes
 * Improving error handling in case of invalid responses by the CF Cloud Controller or if the answer on metadata does not contain values as expected (see also [issue #65](https://github.com/promregator/promregator/issues/65))
 * Metrics received, which do not have any `# HELP` line, may cause a NullPointerException; fixed by adding an empty help string (see also [issue #73](https://github.com/promregator/promregator/issues/73))
+* Multiple target configurations, which get resolved and then have discovered the same application multiple times (e.g. by applicationRegex) could have lead to multiple discovery and multiple scraping of the target. Promregator calculates the "distinct target set" now (see also [issue #75](https://github.com/promregator/promregator/issues/75))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
