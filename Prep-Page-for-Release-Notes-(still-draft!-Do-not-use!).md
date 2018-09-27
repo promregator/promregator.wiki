@@ -11,6 +11,7 @@ This is release v0.5.0 of Promregator. With this release the following changes a
    Reason for this change is caused by a possible misunderstanding of the meaning of the option (see also [issue #70](https://github.com/promregator/promregator/issues/70)).
 
 ## Good-To-Know Information / New Features
+* Support for regular expressions to be used not just on the name of applications, but also on spaces and organizations (see also [issue #35](https://github.com/promregator/promregator/issues/35)).
 * Support for private domains; also improves performance of discovery (see also [issue #64](https://github.com/promregator/promregator/issues/64))
 * The error message in case of timeouts during the discovery phase has been improved (see also [issue #67](https://github.com/promregator/promregator/issues/67))
 * Cache handing of Cloud Foundry requests has been refactored significantly. Configuration options `cf.cache.expiry.*` have been added (see also [issue #67](https://github.com/promregator/promregator/issues/67))
