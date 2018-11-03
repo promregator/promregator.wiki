@@ -13,6 +13,7 @@ This is release v0.5.0 of Promregator. With this release the following changes a
 ## Good-To-Know Information / New Features
 * Support for regular expressions to be used not just on the name of applications, but also on spaces and organizations (see also [issue #35](https://github.com/promregator/promregator/issues/35)).
 * Support for private domains; also improves performance of discovery (see also [issue #64](https://github.com/promregator/promregator/issues/64))
+* It is possible to disable label enrichment for metrics scraped. This allows to use label rewriting in Prometheus and thus having one's own set of custom labeling rules (see also [issue prometheus/docs#76](https://github.com/prometheus/docs/pull/1190)).
 * The error message in case of timeouts during the discovery phase has been improved (see also [issue #67](https://github.com/promregator/promregator/issues/67))
 * Cache handing of Cloud Foundry requests has been refactored significantly. Configuration options `cf.cache.expiry.*` have been added (see also [issue #67](https://github.com/promregator/promregator/issues/67))
 * `cf.target[].applicationRegex` had been case-sensitive before. To be consistent with the behavior of Cloud Foundry, this has been changed to case-insensitive. (see also [issue #76](https://github.com/promregator/promregator/issues/76)).
