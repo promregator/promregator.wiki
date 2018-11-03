@@ -1,6 +1,6 @@
 # Symptom
 
-Up to Promregator version 0.5.0, a rewriting rule is necessary for running Promregator in Single Target Scraping mode. The Prometheus' configuration may contain the following block
+Up to Promregator version 0.5.0 (excluding), a rewriting rule is necessary for running Promregator in Single Target Scraping mode. The Prometheus' configuration may contain the following block
 ```yaml
 relabel_configs:
 - source_labels: [__meta_promregator_target_path]
@@ -17,7 +17,7 @@ Starting with 0.5.0, Promregator *also* sets the metadata label `__metrics_path_
 
 # Solution
 
-It is recommended to remove this configuration from the Prometheus' configuration file to prevent collisions.
+When upgrading or starting to use Promregator version 0.5.0 or later, it is recommended to remove the relabel configuration from the Prometheus' configuration file to prevent collisions.
 
 # References
 
