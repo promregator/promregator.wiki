@@ -17,7 +17,7 @@ Moreover, check that the configurations of Promregator and Prometheus fit to eac
 
 |  | Single Endpoint Scraping Mode | Single Target Scraping Mode |
 |-----------------|----------------------|------------------------|
-| `promregator.scraping.labelEnrichment` = `false` | You should not have **any** `relabel_configs` configured. |  `relabel_configs` should rewrite `instance` at least; usually **no** further rules should exist. |
+| `promregator.scraping.labelEnrichment` = `true` (default) | You should not have **any** `relabel_configs` configured. |  `relabel_configs` should rewrite `instance` at least; usually **no** further rules should exist. |
 | `promregator.scraping.labelEnrichment` = `false` | You should not have **any** `relabel_configs` configured. | `relabel_configs` should rewrite `instance` at least; additional rules as you please. |
 
 # References
