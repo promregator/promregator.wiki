@@ -22,9 +22,9 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.5.3 (Title: Version v0.5.3 Released)
+# For 0.5.4 (Title: Version v0.5.4 Released)
 
-This is release v0.5.3 of Promregator. With this release the following changes are provided:
+This is release v0.5.4 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -33,8 +33,7 @@ none
 none
 
 ## Bug fixes
-* Most recent version of Spring Boot and Reactor Netty is being used, hoping that it will resolve a connection issue (see [issue #83](https://github.com/promregator/promregator/issues/83))
-* An application with health check type "none" could cause a discovery error. The issue had its root cause in the cf-java-client library. The newer version has been included (see [issue #72](https://github.com/promregator/promregator/issues/72)).
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
