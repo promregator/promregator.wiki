@@ -10,6 +10,8 @@ none
 
 ## Bug fixes
 * Fixes a situation Single Target Scraping mode, which could lead to a NullPointerException (see [issue #82](https://github.com/promregator/promregator/issues/82))
+* Most recent version of Spring Boot and Reactor Netty is being used, hoping that it will resolve a connection issue (see [issue #83](https://github.com/promregator/promregator/issues/83))
+* An application with health check type "none" could cause a discovery error. The issue had its root cause in the cf-java-client library. The newer version has been included (see [issue #72](https://github.com/promregator/promregator/issues/72)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -31,7 +33,8 @@ none
 none
 
 ## Bug fixes
-none
+* Most recent version of Spring Boot and Reactor Netty is being used, hoping that it will resolve a connection issue (see [issue #83](https://github.com/promregator/promregator/issues/83))
+* An application with health check type "none" could cause a discovery error. The issue had its root cause in the cf-java-client library. The newer version has been included (see [issue #72](https://github.com/promregator/promregator/issues/72)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -41,45 +44,3 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-
-
-# For 0.4.2 (Title: Version v0.4.2 Released)
-
-This is release v0.4.2 of Promregator. With this release the following changes are provided:
-
-## Must-Know Information
-none
-
-## Good-To-Know Information / New Features
-none
-
-## Bug fixes
-none
-
-## Delivery
-This release of Promregator is delivered via the following channels:
-
-1. via jar-binary package (see attached)
-2. via Docker container available at https://hub.docker.com/r/promregator/promregator/
-
-You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
-
-
-# For 0.3.7 (Title: Version v0.3.7 Released)
-
-This is release v0.3.7 of Promregator. With this release the following changes are provided:
-
-## Must-Know Information
-none
-
-## Good-To-Know Information / New Features
-none
-
-## Bug fixes
-none
-
-## Delivery
-This release of Promregator is delivered via the following channels:
-
-1. via jar-binary package (see attached)
-2. via Docker container available at https://hub.docker.com/r/promregator/promregator/
