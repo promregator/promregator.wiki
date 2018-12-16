@@ -20,9 +20,9 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.5.2 (Title: Version v0.5.2 Released)
+# For 0.5.3 (Title: Version v0.5.3 Released)
 
-This is release v0.5.2 of Promregator. With this release the following changes are provided:
+This is release v0.5.3 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -31,7 +31,7 @@ none
 none
 
 ## Bug fixes
-* Fixes a situation Single Target Scraping mode, which could lead to a NullPointerException (see [issue #82](https://github.com/promregator/promregator/issues/82))
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
