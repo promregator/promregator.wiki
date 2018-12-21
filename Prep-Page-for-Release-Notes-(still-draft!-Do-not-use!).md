@@ -9,6 +9,7 @@ none
 none
 
 ## Bug fixes
+* Only the first 50 applications had been considered in case `applicationRegex` was used in the target configuration. The same might also have happened for spaces and organizations (though that has not been reported so far) (see [issue #85](https://github.com/promregator/promregator/issues/85)) 
 * Fixes a situation Single Target Scraping mode, which could lead to a NullPointerException (see [issue #82](https://github.com/promregator/promregator/issues/82))
 * Most recent version of Spring Boot and Reactor Netty is being used, hoping that it will resolve a connection issue (see [issue #83](https://github.com/promregator/promregator/issues/83))
 * An application with health check type "none" could cause a discovery error. The issue had its root cause in the cf-java-client library. The newer version has been included (see [issue #72](https://github.com/promregator/promregator/issues/72)).
@@ -33,7 +34,7 @@ none
 none
 
 ## Bug fixes
-none
+* Only the first 50 applications had been considered in case `applicationRegex` was used in the target configuration. The same might also have happened for spaces and organizations (though that has not been reported so far) (see [issue #85](https://github.com/promregator/promregator/issues/85)) 
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
