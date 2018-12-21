@@ -9,6 +9,7 @@ none
 none
 
 ## Bug fixes
+* In case an application Id could not be resolved (e.g. because the application name was misspelled), an ugly error message was logged and discovery was partially broken. Instead a proper warning message is now shown (see [issue #86](https://github.com/promregator/promregator/issues/86)) 
 * Only the first 50 applications had been considered in case `applicationRegex` was used in the target configuration. The same might also have happened for spaces and organizations (though that has not been reported so far) (see [issue #85](https://github.com/promregator/promregator/issues/85)) 
 * Fixes a situation Single Target Scraping mode, which could lead to a NullPointerException (see [issue #82](https://github.com/promregator/promregator/issues/82))
 * Most recent version of Spring Boot and Reactor Netty is being used, hoping that it will resolve a connection issue (see [issue #83](https://github.com/promregator/promregator/issues/83))
