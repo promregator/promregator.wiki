@@ -25,9 +25,9 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.5.5 (Title: Version v0.5.5 Released)
+# For 0.5.6 (Title: Version v0.5.6 Released)
 
-This is release v0.5.5 of Promregator. With this release the following changes are provided:
+This is release v0.5.6 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -36,7 +36,7 @@ none
 none
 
 ## Bug fixes
-* Implementing a Cloud Foundry Client watchdog, which should detect a broken connection to the Cloud Controller and try to re-establish the connection (see [issue #83](https://github.com/promregator/promregator/issues/83)).
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
