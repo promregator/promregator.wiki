@@ -14,6 +14,7 @@ none
 * Fixes a situation Single Target Scraping mode, which could lead to a NullPointerException (see [issue #82](https://github.com/promregator/promregator/issues/82))
 * Most recent version of Spring Boot and Reactor Netty is being used, hoping that it will resolve a connection issue (see [issue #83](https://github.com/promregator/promregator/issues/83))
 * An application with health check type "none" could cause a discovery error. The issue had its root cause in the cf-java-client library. The newer version has been included (see [issue #72](https://github.com/promregator/promregator/issues/72)).
+* Implementing a Cloud Foundry Client watchdog, which should detect a broken connection to the Cloud Controller and try to re-establish the connection (see [issue #83](https://github.com/promregator/promregator/issues/83)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -35,7 +36,7 @@ none
 none
 
 ## Bug fixes
-none
+* Implementing a Cloud Foundry Client watchdog, which should detect a broken connection to the Cloud Controller and try to re-establish the connection (see [issue #83](https://github.com/promregator/promregator/issues/83)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
