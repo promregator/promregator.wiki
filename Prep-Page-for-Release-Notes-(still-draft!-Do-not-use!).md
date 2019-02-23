@@ -32,13 +32,15 @@ You may verify the consistency of your download using the hash values/checksums 
 This is release v0.5.6 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
-none
+* The default number of Tomcat worker threads was reduced from 200 to 16. Too high numbers may render Promregator unresponsive and may lead to Out of Memory situations. If you have a high-load environment, you have to check the maximal number of threads which you require (if in Single Target Scraping mode, usually equivalent to the number of concurrent connections to Promregator) and adjust the configuration parameter `server.tomcat.max-threads` accordingly.
+
 
 ## Good-To-Know Information / New Features
-none
+* Also the determination of application identifiers of applications in spaces is cached now. The high number of requests caused major latency to be introduced for several processes. 
 
 ## Bug fixes
-none
+* Major flaw in caching system, which may have caused that redundant calls have been sent to the Cloud Controller, practically making almost all cache request behave like cache misses (see [issue #83](https://github.com/promregator/promregator/issues/83)).
+
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
