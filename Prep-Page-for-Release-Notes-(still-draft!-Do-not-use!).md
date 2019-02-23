@@ -27,20 +27,18 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.5.6 (Title: Version v0.5.6 Released)
+# For 0.5.7 (Title: Version v0.5.7 Released)
 
-This is release v0.5.6 of Promregator. With this release the following changes are provided:
+This is release v0.5.7 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
-* The default number of Tomcat worker threads was reduced from 200 to 16. Too high numbers may render Promregator unresponsive and may lead to Out of Memory situations. If you have a high-load environment, you have to check the maximal number of threads which you require (if in Single Target Scraping mode, usually equivalent to the number of concurrent connections to Promregator) and adjust the configuration parameter `server.tomcat.max-threads` accordingly (see [issue #83](https://github.com/promregator/promregator/issues/83)).
-
+none
 
 ## Good-To-Know Information / New Features
-* Also the determination of application identifiers of applications in spaces is cached now. The high number of requests caused major latency to be introduced for several processes (see [issue #83](https://github.com/promregator/promregator/issues/83)). 
+none
 
 ## Bug fixes
-* Major flaw in caching system, which may have caused that redundant calls have been sent to the Cloud Controller, practically making almost all cache request behave like cache misses (see [issue #83](https://github.com/promregator/promregator/issues/83)).
-
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
