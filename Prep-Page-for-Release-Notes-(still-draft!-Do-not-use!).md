@@ -28,9 +28,9 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.5.7 (Title: Version v0.5.7 Released)
+# For 0.5.8 (Title: Version v0.5.8 Released)
 
-This is release v0.5.7 of Promregator. With this release the following changes are provided:
+This is release v0.5.8 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -39,7 +39,7 @@ none
 none
 
 ## Bug fixes
-* The fetcher thread pool could suffer from resource starvation in case targets did not properly complete and/or close connections. This could go so far that no scraping was possible anymore. The two new configuration options `promregator.scraping.connectionTimeout` and `promregator.scraping.socketReadTimeout` have been introduced to set appropriate timeouts. They become enabled by default (see also [issue #94](https://github.com/promregator/promregator/issues/94)).
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
