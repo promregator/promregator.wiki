@@ -38,7 +38,7 @@ none
 none
 
 ## Bug fixes
-none
+* The fetcher thread pool could suffer from resource starvation in case targets did not properly complete and/or close connections to targets. This could go so far that no scraping was possible anymore. The two new configuration options `promregator.scraping.connectionTimeout` and `promregator.scraping.socketReadTimeout` have been introduced to set appropriate connection timeouts. They become enabled by default (see also [issue #94](https://github.com/promregator/promregator/issues/94)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
