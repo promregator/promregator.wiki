@@ -18,6 +18,8 @@ This is release v0.6.0 of Promregator. With this release the following changes a
 * An application with health check type "none" could cause a discovery error. The issue had its root cause in the cf-java-client library. The newer version has been included (see [issue #72](https://github.com/promregator/promregator/issues/72)).
 * Implementing a Cloud Foundry Client watchdog, which should detect a broken connection to the Cloud Controller and try to re-establish the connection (see [issue #83](https://github.com/promregator/promregator/issues/83)).
 * The fetcher thread pool could suffer from resource starvation in case targets did not properly complete and/or close connections. This could go so far that no scraping was possible anymore. The two new configuration options `promregator.scraping.connectionTimeout` and `promregator.scraping.socketReadTimeout` have been introduced to set appropriate timeouts. They become enabled by default (see also [issue #94](https://github.com/promregator/promregator/issues/94)).
+* Erroneous cache entries have been kept in the cache for too long. This especially may be harmful, If the cache timeouts are set to high values, such as for the org cache (see also [issue #96](https://github.com/promregator/promregator/issues/96)).
+* The locking of cache entries on initial load situations had been done with non-unique lock objects. This may have lead to superfluous requests bypassing the cache. The behavior may be seen at the space or application caches only ; the org cache was not affected (see also [issue #100](https://github.com/promregator/promregator/issues/100)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -39,7 +41,8 @@ none
 none
 
 ## Bug fixes
-none
+* Erroneous cache entries have been kept in the cache for too long. This especially may be harmful, If the cache timeouts are set to high values, such as for the org cache (see also [issue #96](https://github.com/promregator/promregator/issues/96)).
+* The locking of cache entries on initial load situations had been done with non-unique lock objects. This may have lead to superfluous requests bypassing the cache. The behavior may be seen at the space or application caches only ; the org cache was not affected (see also [issue #100](https://github.com/promregator/promregator/issues/100)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
