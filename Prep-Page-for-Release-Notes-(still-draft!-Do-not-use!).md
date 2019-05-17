@@ -8,6 +8,7 @@ This is release v0.6.0 of Promregator. With this release the following changes a
 ## Good-To-Know Information / New Features
 * Introduction of `cf.connectionPool.size` and `cf.threadPool.size`, which permits to configure the connection handling and I/O thread pool size in high-load environments. For details on these options refer to the configuration page (see [issue #83](https://github.com/promregator/promregator/issues/83)).
 * Also the determination of application identifiers of applications in spaces is cached now. The high number of requests caused major latency to be introduced for several processes (see [issue #83](https://github.com/promregator/promregator/issues/83)).
+* First stage of support for encrypted passwords in spring configuration (see [issue #62](https://github.com/promregator/promregator/issues/62) and [issue #88](https://github.com/promregator/promregator/issues/88)).
 * To be able to deploy to Maven Central, the groupId of Promregator was changed from `org.cloudfoundry` to `com.github.promregator` (see [issue #104](https://github.com/promregator/promregator/issues/104)).
 * The disk space footprint of the Docker image got reduced by a rearranged build process (see [issue #106](https://github.com/promregator/promregator/issues/106)).
 
