@@ -12,7 +12,10 @@ Attempt to merge metric xxx, but types are deviating: ...
 You are seeing the warning message
 
 ```
-Scraping resulted in a collision of metric types for metric with name xxx. The conflicting types provided were X and Y. The data with type X is kept, while the other metrics values will be dropped. For further details see also https://github.com/promregator/promregator/wiki/Multiple-Type-Declarations-of-a-Metric-Cause-a-Collision-in-Single-Endpoint-Scraping-Mode ; Details: ...
+Scraping resulted in a collision of metric types for metric with name xxx. 
+The conflicting types provided were X and Y. 
+The data with type X is kept, while the other metrics values will be dropped. 
+For further details see also https://github.com/promregator/promregator/wiki/Multiple-Type-Declarations-of-a-Metric-Cause-a-Collision-in-Single-Endpoint-Scraping-Mode ; Details: ...
 ```
 (Promregator version 0.6.0 and later).
 
