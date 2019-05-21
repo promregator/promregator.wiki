@@ -20,6 +20,7 @@ We have a huge bulk of documentation in the meantime. The author of almost all t
 
 * Proof-reading the documentation (simply from a point of view of language). Send Pull Requests to fix the stuff
 * Improve the documentation as whole, by adding additional tutorials, quickstart guides, FAQs, etc.
+* Our current documentation is purely written in Markdown. Whilst this is not bad as such, there are much better content management systems and users today are used to look at much better designed webpages. We could make use of ghpages or even consider porting all our documentation to an own domain. A concept for that would be needed and shall be discussed.
 
 ## Testers
 
