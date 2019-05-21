@@ -1,6 +1,6 @@
 # Symptoms
 
-You are missing a set of metric values for one metric from one target instance, but still may receive metric values for others.
+You are missing a set of metric values for one metric from one target instance, but still may receive metric values from others.
 
 You are seeing the warning message
 
