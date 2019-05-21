@@ -26,7 +26,7 @@ Prometheus requires metrics to declare [a type for it](https://prometheus.io/doc
 
 * Counter
 * Gauge
-* Histogramag
+* Histogram
 * Summary
 
 Each metric may have multiple values, which, however, must be separated by deviating tags. 
