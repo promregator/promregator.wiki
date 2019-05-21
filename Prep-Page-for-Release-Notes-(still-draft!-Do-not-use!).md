@@ -11,6 +11,7 @@ This is release v0.6.0 of Promregator. With this release the following changes a
 * Support for encrypted passwords in spring configuration including support for setting the encryption key using Docker Secrets (see [issue #62](https://github.com/promregator/promregator/issues/62) and [issue #88](https://github.com/promregator/promregator/issues/88)).
 * To be able to deploy to Maven Central, the groupId of Promregator was changed from `org.cloudfoundry` to `com.github.promregator` (see [issue #104](https://github.com/promregator/promregator/issues/104)).
 * The disk space footprint of the Docker image got reduced by a rearranged build process (see [issue #106](https://github.com/promregator/promregator/issues/106)).
+* Spring Boot version has been updated to the 2.1.x series to fix possible known vulnerabilities (though we are not aware of anything concrete) (see [issue #108](https://github.com/promregator/promregator/issues/108))
 
 ## Bug fixes
 * Major flaw in caching system, which may have caused that redundant calls have been sent to the Cloud Controller, practically making almost all cache request behave like cache misses (see [issue #83](https://github.com/promregator/promregator/issues/83)).
