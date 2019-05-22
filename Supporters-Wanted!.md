@@ -30,6 +30,14 @@ Many cases are today already covered by appropriate unit tests in Promregator (a
 * At least on every minor release (not just a patch), there is need to perform manual tests (at least until the stuff is automated). We should have short tests scripts for those cases and the stuff should be tested for regressions.
 * Better than manual tests would be to automate those stuff. The concept of MIT/integration tests is currently still open. Thus, there is huge room for influence on this topic. 
 
+## Performance Analysis
+
+One major quality Promregator has to provide is performance: As scraping intervals usually are in the range of 10 - 15 seconds, responses need to be generated for targets involved within that same time frame. So far, performance is only ensured using timeout parameters, but we lack detailed performance analysis. This brings up the following tasks, where a contributor could help:
+
+* Provide a proper concept where and what shall be subject to performance measurements.
+* Implement a performance measurement environment into the Jenkins' delivery pipeline, such that performance measurement takes place automatically. 
+* Store the results somewhere centrally, providing a historical overview such that performance comparison over time becomes possible. 
+
 ## New Environments
 
 Promregator is delivered using several channels. This permits to use it in various known and unknown environments. Mainly lacking knowledge about many of them, we did not run them before in environments such as
