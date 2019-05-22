@@ -1,4 +1,4 @@
-Promregator is continuously growing. Besides implementation topics like [bugs and (feature) enhancements](https://github.com/promregator/promregator/issues), Promregator has come to the age where additional support is appreciated. Especially in the following topics, we currently seek support from volunteers:
+Promregator is continuously growing. Besides implementation topics like [bugs and (feature) enhancements](https://github.com/promregator/promregator/issues) (to which any developer is welcome to contribute anyway :grin:), Promregator has come to the age where additional support is appreciated. Especially in the following topics, we currently seek support from volunteers:
 
 
 ## Community
