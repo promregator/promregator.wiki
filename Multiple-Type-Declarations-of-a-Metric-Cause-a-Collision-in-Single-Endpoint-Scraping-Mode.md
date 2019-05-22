@@ -31,7 +31,7 @@ Prometheus requires metrics to declare [a type for it](https://prometheus.io/doc
 
 Each metric may have multiple values, which, however, must be separated by deviating tags. 
 
-By providing tags to metrics providing knowledge about the data's origin, Promregator tries to ensure that metric values are not overwriting each other. However, Prometheus requires that a metrics keeps its type. 
+By providing tags to metrics providing knowledge about the data's origin, Promregator tries to ensure that metric values are not overwriting each other. However, Prometheus requires that metrics keep their type. 
 
 If Promregator is running in *Single Endpoint Scraping mode* and scraped more than one target instance, then the following race situation may occur:
 
