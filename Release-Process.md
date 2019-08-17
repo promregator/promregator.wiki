@@ -30,7 +30,8 @@ This is release vX.Y.Z of promregator. With this release the following changes a
 This release of Promregator is delivered via the following channels:
 
 1. via jar-binary package (see attached)
-2. via Docker container available at https://hub.docker.com/r/promregator/promregator/
+2. via jar-binary package available on Maven Central (via [OSSRH](https://central.sonatype.org/pages/ossrh-guide.html))
+3. via Docker container available at https://hub.docker.com/r/promregator/promregator/
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". That file has been signed by [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 ```
