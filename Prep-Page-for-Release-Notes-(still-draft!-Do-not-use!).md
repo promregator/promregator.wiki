@@ -38,9 +38,9 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.5.8 (Title: Version v0.5.8 Released)
+# For 0.5.9 (Title: Version v0.5.9 Released)
 
-This is release v0.5.8 of Promregator. With this release the following changes are provided:
+This is release v0.5.9 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -49,9 +49,7 @@ none
 none
 
 ## Bug fixes
-* Erroneous cache entries have been kept in the cache for too long. This especially may be harmful, If the cache timeouts are set to high values, such as for the org cache (see also [issue #96](https://github.com/promregator/promregator/issues/96)).
-* The locking of cache entries on initial load situations had been done with non-unique lock objects. This may have lead to superfluous requests bypassing the cache. The behavior may be seen at the space or application caches only ; the org cache was not affected (see also [issue #100](https://github.com/promregator/promregator/issues/100)).
-* Spring-Boot (and its dependencies) has been updated to 2.0.9
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
