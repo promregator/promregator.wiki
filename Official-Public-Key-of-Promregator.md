@@ -59,3 +59,4 @@ ewIn5Ogm
 =EgC0
 -----END PGP PUBLIC KEY BLOCK-----
 ```
+The signing key is also available via the usual public GPG Key Server such as [keys.gnupg.net](http://keys.gnupg.net/pks/lookup?op=vindex&hash=on&fingerprint=on&search=0x2483051C0D49EDA0).
