@@ -9,7 +9,7 @@ none
 none
 
 ## Bug fixes
-none
+* Due to [a bug in Tomcat 9.0.22](http://mail-archives.apache.org/mod_mbox/tomcat-dev/201907.mbox/%3Cbug-63570-78@https.bz.apache.org/bugzilla/%3E), target IP addresses/hostnames of the discovery response could return the address of the caller instead of the Promregator server (see also [#119](https://github.com/promregator/promregator/issues/119)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -32,7 +32,7 @@ none
 none
 
 ## Bug fixes
-none
+* Due to [a bug in Tomcat 9.0.22](http://mail-archives.apache.org/mod_mbox/tomcat-dev/201907.mbox/%3Cbug-63570-78@https.bz.apache.org/bugzilla/%3E), target IP addresses/hostnames of the discovery response could return the address of the caller instead of the Promregator server (see also [#119](https://github.com/promregator/promregator/issues/119)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
