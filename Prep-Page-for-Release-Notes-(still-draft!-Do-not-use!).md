@@ -21,9 +21,9 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.6.1 (Title: Version v0.6.1 Released)
+# For 0.6.2 (Title: Version v0.6.2 Released)
 
-This is release v0.6.1 of Promregator. With this release the following changes are provided:
+This is release v0.6.2 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -32,7 +32,7 @@ none
 none
 
 ## Bug fixes
-* Due to [a bug in Tomcat 9.0.22](http://mail-archives.apache.org/mod_mbox/tomcat-dev/201907.mbox/%3Cbug-63570-78@https.bz.apache.org/bugzilla/%3E), target IP addresses/hostnames of the discovery response could return the address of the caller instead of the Promregator server (see also [#119](https://github.com/promregator/promregator/issues/119)).
+none 
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
