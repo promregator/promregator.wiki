@@ -6,7 +6,7 @@ This is release v0.7.0 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-none
+* Added support for JSON-formatted logging (see also [#120](https://github.com/promregator/promregator/issues/120))
 
 ## Bug fixes
 * Due to [a bug in Tomcat 9.0.22](https://bz.apache.org/bugzilla/show_bug.cgi?id=63570), target IP addresses/hostnames of the discovery response could return the address of the caller instead of the Promregator server (see also [#119](https://github.com/promregator/promregator/issues/119)).
@@ -29,7 +29,7 @@ This is release v0.6.2 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-none
+* Added support for JSON-formatted logging (see also [#120](https://github.com/promregator/promregator/issues/120))
 
 ## Bug fixes
 none 
