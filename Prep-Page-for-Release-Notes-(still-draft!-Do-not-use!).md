@@ -10,6 +10,7 @@ none
 
 ## Bug fixes
 * Due to [a bug in Tomcat 9.0.22](https://bz.apache.org/bugzilla/show_bug.cgi?id=63570), target IP addresses/hostnames of the discovery response could return the address of the caller instead of the Promregator server (see also [#119](https://github.com/promregator/promregator/issues/119)).
+* Security: [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) indicated that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifact as it transitively uses `org.apache.commons:commons-compress` which is subject to CVE-2019-12402. As of writing there are no known attacks on this. To eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -32,7 +33,7 @@ none
 none 
 
 ## Bug fixes
-none 
+* Security: [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) indicated that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifact as it transitively uses `org.apache.commons:commons-compress` which is subject to CVE-2019-12402. As of writing there are no known attacks on this. To eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -55,7 +56,7 @@ none
 none
 
 ## Bug fixes
-none
+* Security: [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) indicated that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifact as it transitively uses `org.apache.commons:commons-compress` which is subject to CVE-2019-12402. As of writing there are no known attacks on this. To eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
