@@ -10,7 +10,8 @@ none
 
 ## Bug fixes
 * Due to [a bug in Tomcat 9.0.22](https://bz.apache.org/bugzilla/show_bug.cgi?id=63570), target IP addresses/hostnames of the discovery response could return the address of the caller instead of the Promregator server (see also [#119](https://github.com/promregator/promregator/issues/119)).
-* Security: [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) indicated that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifact as it transitively uses `org.apache.commons:commons-compress` which is subject to CVE-2019-12402. As of writing there are no known attacks on this. To eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
+* [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) gave reason that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifacts (CVE-2019-12402), as it transitively uses `org.apache.commons:commons-compress`. As of writing there are no known attacks on this and no place is known where the vulnerability could be exploited. Yet, to eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
+* Additional sanitation is introduced for JSON responses provided by the OAuth authentication server in case of using OAuth2XSUAA credentials for scraping ([#126](https://github.com/promregator/promregator/issues/126)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -33,7 +34,8 @@ none
 none 
 
 ## Bug fixes
-* Security: [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) indicated that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifact as it transitively uses `org.apache.commons:commons-compress` which is subject to CVE-2019-12402. As of writing there are no known attacks on this. To eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
+* [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) gave reason that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifacts (CVE-2019-12402), as it transitively uses `org.apache.commons:commons-compress`. As of writing there are no known attacks on this and no place is known where the vulnerability could be exploited. Yet, to eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
+* Additional sanitation is introduced for JSON responses provided by the OAuth authentication server in case of using OAuth2XSUAA credentials for scraping ([#126](https://github.com/promregator/promregator/issues/126)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -56,7 +58,8 @@ none
 none
 
 ## Bug fixes
-* Security: [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) indicated that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifact as it transitively uses `org.apache.commons:commons-compress` which is subject to CVE-2019-12402. As of writing there are no known attacks on this. To eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
+* [Pull Request 125](https://github.com/promregator/promregator/pull/125) / [Issue 126](https://github.com/promregator/promregator/issues/126) gave reason that Promregator might be vulnerable to a denial of service attack based on manipulated file names on compressed artifacts (CVE-2019-12402), as it transitively uses `org.apache.commons:commons-compress`. As of writing there are no known attacks on this and no place is known where the vulnerability could be exploited. Yet, to eliminate any risk, the affected libraries have been updated to a version where a security fix (provided by the library authors) is available.
+* Additional sanitation is introduced for JSON responses provided by the OAuth authentication server in case of using OAuth2XSUAA credentials for scraping ([#126](https://github.com/promregator/promregator/issues/126)). 
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
