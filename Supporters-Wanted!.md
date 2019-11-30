@@ -7,7 +7,7 @@ The community is still in its infancy. There are many open topics, which would b
 
 * Seek and find an environment where a user-level discussion/mailinglist/forum may be hosted. This could be anything from Discord, Google Groups or a public forum. In general, I currently dislike a little the idea to make the "big Internet players even bigger" by feeding them with additional data. However, you may convince me...
 * Check if that very same infrastructure could also be used for developer's internal discussion. As of today the number of regular code contributors is small (not to say, it's one), but hopefully this also changes in the near future.
-* Check if that very sa,e infrastructure would also support something like a "Promregator announcement" list to which all users could subscribe to. Writing information to that channel would be highly restrictive, e.g. if new release were sent or in case severe issues (e.g. security-related stuff) would have to be communicated. There shall not be any discussion permitted on that communication channel. 
+* Check if that very same infrastructure would also support something like a "Promregator announcement" list to which all users could subscribe to. Writing information to that channel would be highly restrictive, e.g. if new release were sent or in case severe issues (e.g. security-related stuff) would have to be communicated. There shall not be any discussion permitted on that communication channel. 
 * Moderate the user-level discussion forum/mailinglist accordingly.
 * Provide assistance for first-time users, guiding them after their first hurdles especially once they have finished the quickstart guide. 
 * Promote (but don't sell!) Promregator to others. This could mean (but is not meant to be limited to)
