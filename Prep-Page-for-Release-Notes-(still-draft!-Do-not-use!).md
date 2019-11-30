@@ -7,6 +7,7 @@ none
 
 ## Good-To-Know Information / New Features
 * Added support for JSON-formatted logging (see also [#120](https://github.com/promregator/promregator/issues/120))
+* Separation of proxy configuration between API host (CFCC) and application containers, deprecating `cf.proxyHost` and `cf.proxyPort`. The two options still work in a compatible manner, but shall not be used anymore. Use `cf.proxy.host`, `cf.proxy.port`, `promregator.scraping.proxy.host` and `promregator.scraping.proxy.port` instead (see also [#128](https://github.com/promregator/promregator/issues/128))
 
 ## Bug fixes
 * Due to [a bug in Tomcat 9.0.22](https://bz.apache.org/bugzilla/show_bug.cgi?id=63570), target IP addresses/hostnames of the discovery response could return the address of the caller instead of the Promregator server (see also [#119](https://github.com/promregator/promregator/issues/119)).
@@ -31,7 +32,7 @@ This is release v0.6.4 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-none 
+* Separation of proxy configuration between API host (CFCC) and application containers, deprecating `cf.proxyHost` and `cf.proxyPort`. The two options still work in a compatible manner, but shall not be used anymore. Use `cf.proxy.host`, `cf.proxy.port`, `promregator.scraping.proxy.host` and `promregator.scraping.proxy.port` instead (see also [#128](https://github.com/promregator/promregator/issues/128))
 
 ## Bug fixes
 none
