@@ -24,15 +24,15 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.6.4 (Title: Version v0.6.4 Released)
+# For 0.6.5 (Title: Version v0.6.5 Released)
 
-This is release v0.6.4 of Promregator. With this release the following changes are provided:
+This is release v0.6.5 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
 
 ## Good-To-Know Information / New Features
-* Separation of proxy configuration between API host (CFCC) and application containers, deprecating `cf.proxyHost` and `cf.proxyPort`. The two options still work in a compatible manner, but shall not be used anymore. Use `cf.proxy.host`, `cf.proxy.port`, `promregator.scraping.proxy.host` and `promregator.scraping.proxy.port` instead (see also [#128](https://github.com/promregator/promregator/issues/128))
+none
 
 ## Bug fixes
 none
