@@ -9,7 +9,7 @@ none
 none
 
 ## Bug fixes
-* A potential vulnerability using Polymorphic Typing in Jackson Parsers has been closed (see also [CVE-2019-14439](http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-14439)). Note that there is no indication to Promregator that the vulnerability was exploitable.
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -31,7 +31,7 @@ none
 none
 
 ## Bug fixes
-* A potential vulnerability using Polymorphic Typing in Jackson Parsers has been closed (see also [CVE-2019-14439](http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2019-14439)). Note that there is no indication to Promregator that the vulnerability was exploitable.
+none 
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
