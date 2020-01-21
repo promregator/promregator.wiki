@@ -9,7 +9,7 @@ none
 none
 
 ## Bug fixes
-none
+* There were [known direct memory leaks in cf-java-client 3.17.1.RELEASE and earlier](https://github.com/cloudfoundry/cf-java-client/issues/903). Code reading of the correction indicate cases where also Promregator might be affected. The symptom would most likely comprise of "OutOfMemory" situations. A final verification was not possible though (see also [issue #155](https://github.com/promregator/promregator/issues/155)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -31,7 +31,7 @@ none
 none
 
 ## Bug fixes
-none 
+* There were [known direct memory leaks in cf-java-client 3.17.1.RELEASE and earlier](https://github.com/cloudfoundry/cf-java-client/issues/903). Code reading of the correction indicate cases where also Promregator might be affected. The symptom would most likely comprise of "OutOfMemory" situations. A final verification was not possible though (see also [issue #155](https://github.com/promregator/promregator/issues/155)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
