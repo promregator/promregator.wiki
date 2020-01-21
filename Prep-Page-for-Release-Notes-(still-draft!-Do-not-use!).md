@@ -6,9 +6,10 @@ This is release v0.8.0 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-none
+* Adding a new configuration option `cf.watchdog.timeout` which permits changing the Cloud Foundry Watchdog timeout. 
 
 ## Bug fixes
+* Fixing the case that the configuration option `cf.watchdog` did not work properly. To make it working together with `cf.watchdog.timeout`, the non-working configuration option `cf.watchdog` was renamed to `cf.watchdog.enabled`.
 * There were [known direct memory leaks in cf-java-client 3.17.1.RELEASE and earlier](https://github.com/cloudfoundry/cf-java-client/issues/903). Code reading of the correction indicate cases where also Promregator might be affected. The symptom would most likely comprise of "OutOfMemory" situations. A final verification was not possible though (see also [issue #155](https://github.com/promregator/promregator/issues/155)).
 
 ## Delivery
