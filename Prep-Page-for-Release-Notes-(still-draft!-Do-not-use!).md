@@ -20,9 +20,9 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-# For 0.7.2 (Title: Version v0.7.2 Released)
+# For 0.7.3 (Title: Version v0.7.3 Released)
 
-This is release v0.7.2 of Promregator. With this release the following changes are provided:
+This is release v0.7.3 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -31,7 +31,7 @@ none
 none
 
 ## Bug fixes
-* There were [known direct memory leaks in cf-java-client 3.17.1.RELEASE and earlier](https://github.com/cloudfoundry/cf-java-client/issues/903). Code reading of the correction indicate cases where also Promregator might be affected. The symptom would most likely comprise of "OutOfMemory" situations. A final verification was not possible though (see also [issue #155](https://github.com/promregator/promregator/issues/155)).
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
