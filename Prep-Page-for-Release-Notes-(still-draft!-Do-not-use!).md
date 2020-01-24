@@ -7,6 +7,8 @@ none
 
 ## Good-To-Know Information / New Features
 * Adding a new configuration option `cf.watchdog.timeout` which permits changing the Cloud Foundry Watchdog timeout. 
+* Adding new configuration options `cf.watchdog.rate` and `cf.watchdog.initialDelay` which permits changing the Cloud Foundry Watchdog frequency and initial delay.
+* Adding a new configuration option `cf.watchdog.restartCount` which permits providing an upper number of attempts to reconnect to Cloud Foundry Controller before Promregator tries to restart itself.
 
 ## Bug fixes
 * Fixing the case that the configuration option `cf.watchdog` did not work properly. To make it working together with `cf.watchdog.timeout`, the non-working configuration option `cf.watchdog` was renamed to `cf.watchdog.enabled`.
