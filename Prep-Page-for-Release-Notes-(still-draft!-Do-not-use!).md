@@ -13,6 +13,7 @@ none
 ## Bug fixes
 * Fixing the case that the configuration option `cf.watchdog` did not work properly. To make it working together with `cf.watchdog.timeout`, the non-working configuration option `cf.watchdog` was renamed to `cf.watchdog.enabled`.
 * There were [known direct memory leaks in cf-java-client 3.17.1.RELEASE and earlier](https://github.com/cloudfoundry/cf-java-client/issues/903). Code reading of the correction indicate cases where also Promregator might be affected. The symptom would most likely comprise of "OutOfMemory" situations. A final verification was not possible though (see also [issue #155](https://github.com/promregator/promregator/issues/155)).
+* Includes an upgraded version of the underlying [Cloud Foundry Client library](https://github.com/cloudfoundry/cf-java-client). This solves a memory leak of the direct memory pool, which only surfaced on expiry of the CF tokens (see also [cf-java-client#1029](https://github.com/cloudfoundry/cf-java-client/pull/1029)). Promregator is also affected by this. Kudos go to @checketts and @warlockza. 
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -34,7 +35,7 @@ none
 none
 
 ## Bug fixes
-none
+* Includes an upgraded version of the underlying [Cloud Foundry Client library](https://github.com/cloudfoundry/cf-java-client). This solves a memory leak of the direct memory pool, which only surfaced on expiry of the CF tokens (see also [cf-java-client#1029](https://github.com/cloudfoundry/cf-java-client/pull/1029)). Promregator is also affected by this. Kudos go to @checketts and @warlockza. 
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
