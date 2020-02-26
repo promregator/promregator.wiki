@@ -22,4 +22,4 @@ Yet, we haven't switched the "default branch" from `master` to `simplifiedProm` 
 
 # Simplification List
 
-The simplification list can be found at the project's board.
+The simplification list can be found at the [project's board](https://github.com/promregator/promregator/projects/2).
