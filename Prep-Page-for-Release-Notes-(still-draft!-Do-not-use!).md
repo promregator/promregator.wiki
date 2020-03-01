@@ -37,7 +37,7 @@ none
 none
 
 ## Bug fixes
-none
+* On connection resets it may have happened that the previous connection pool (open connections and associated threads) have been leaked. This could have led to a resource leak. The resources are released explicitly now (see also [issue #161](https://github.com/promregator/promregator/issues/161)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
