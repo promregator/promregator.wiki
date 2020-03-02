@@ -10,6 +10,7 @@ none
 * Adding new configuration options `cf.watchdog.rate` and `cf.watchdog.initialDelay` which permits changing the Cloud Foundry Watchdog frequency and initial delay.
 * Adding a new configuration option `cf.watchdog.restartCount` which permits providing an upper number of attempts to reconnect to Cloud Foundry Controller before Promregator tries to restart itself.
 * Performance improvement in case of large numbers of orgs/spaces/applications especially when performing initial discovery (see also issue [#157](https://github.com/promregator/promregator/pull/157)). Kudos go to @checketts.
+* The logging message "Application id could not be found for org 'x', space 'y' and application 'z'. Check your configuration; skipping it for now" could be raised such often that it caused log flooding. The message has been adapted and moved to be emitted from a dedicated own Logger such that it can be muted by setting `logging.org.cloudfoundry.promregator.scanner.ReactiveTargetResolver.EmptyTarget` to `ERROR` or higher (see also [issue #164](https://github.com/promregator/promregator/issues/164)).
 
 ## Bug fixes
 * Fixing the case that the configuration option `cf.watchdog` did not work properly. To make it working together with `cf.watchdog.timeout`, the non-working configuration option `cf.watchdog` was renamed to `cf.watchdog.enabled`.
@@ -34,10 +35,11 @@ This is release v0.7.4 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-none
+* The logging message "Application id could not be found for org 'x', space 'y' and application 'z'. Check your configuration; skipping it for now" could be raised such often that it caused log flooding. The message has been adapted and moved to be emitted from a dedicated own Logger such that it can be muted by setting `logging.org.cloudfoundry.promregator.scanner.ReactiveTargetResolver.EmptyTarget` to `ERROR` or higher (see also [issue #164](https://github.com/promregator/promregator/issues/164)).
 
 ## Bug fixes
 * On connection resets it may have happened that the previous connection pool (open connections and associated threads) have been leaked. This could have led to a resource leak. The resources are released explicitly now (see also [issue #161](https://github.com/promregator/promregator/issues/161)).
+
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
