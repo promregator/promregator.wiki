@@ -27,19 +27,18 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-# For 0.7.4 (Title: Version v0.7.4 Released)
+# For 0.7.5 (Title: Version v0.7.5 Released)
 
-This is release v0.7.4 of Promregator. With this release the following changes are provided:
+This is release v0.7.5 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
 
 ## Good-To-Know Information / New Features
-* The logging message "Application id could not be found for org 'x', space 'y' and application 'z'. Check your configuration; skipping it for now" could be raised such often that it caused log flooding. The message has been adapted and moved to be emitted from a dedicated own Logger such that it can be muted by setting `logging.org.cloudfoundry.promregator.scanner.ReactiveTargetResolver.EmptyTarget` to `ERROR` or higher (see also [issue #164](https://github.com/promregator/promregator/issues/164)).
+none
 
 ## Bug fixes
-* On connection resets it may have happened that the previous connection pool (open connections and associated threads) have been leaked. This could have led to a resource leak. The resources are released explicitly now (see also [issue #161](https://github.com/promregator/promregator/issues/161)).
-
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
