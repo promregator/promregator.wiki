@@ -18,6 +18,7 @@ none
 * Includes an upgraded version of the underlying [Cloud Foundry Client library](https://github.com/cloudfoundry/cf-java-client). This solves a memory leak of the direct memory pool, which only surfaced on expiry of the CF tokens (see also [cf-java-client#1029](https://github.com/cloudfoundry/cf-java-client/pull/1029)). Promregator is also affected by this. Kudos go to @checketts and @warlockza. 
 * On connection resets it may have happened that the previous connection pool (open connections and associated threads) have been leaked. This could have led to a resource leak. The resources are released explicitly now (see also [issue #161](https://github.com/promregator/promregator/issues/161)).
 * The docker images created for 0.7.3 and 0.7.4 had installed a mixture of OpenJDK8 and OpenJDK11. This leads to a failure on startup when using usual start parameters (see also [issue #169](https://github.com/promregator/promregator/issues/169)).
+* Specifying a target which did not have a fully-specified `orgName` while having enabled the new Caffeine Cache led to `NullPointerException`s (see also [pull request #172](https://github.com/promregator/promregator/pull/172)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -39,7 +40,7 @@ none
 none
 
 ## Bug fixes
-none
+* Specifying a target which did not have a fully-specified `orgName` while having enabled the new Caffeine Cache led to `NullPointerException`s (see also [pull request #172](https://github.com/promregator/promregator/pull/172)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
