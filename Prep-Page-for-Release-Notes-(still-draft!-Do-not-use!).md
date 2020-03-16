@@ -21,6 +21,7 @@ none
 * On connection resets it may have happened that the previous connection pool (open connections and associated threads) have been leaked. This could have led to a resource leak. The resources are released explicitly now (see also [issue #161](https://github.com/promregator/promregator/issues/161)).
 * The docker images created for 0.7.3 and 0.7.4 had installed a mixture of OpenJDK8 and OpenJDK11. This leads to a failure on startup when using usual start parameters (see also [issue #169](https://github.com/promregator/promregator/issues/169)).
 * Specifying a target which did not have a fully-specified `orgName` while having enabled the new Caffeine Cache led to `NullPointerException`s (see also [pull request #172](https://github.com/promregator/promregator/pull/172)).
+* Applications which have malformed metric documents may cause the scraping to fail with a NullPointerException. The coding has been made more robust to handle this (see also [pull request #175](https://github.com/promregator/promregator/issue/175)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
