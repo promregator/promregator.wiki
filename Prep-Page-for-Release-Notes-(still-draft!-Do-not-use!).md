@@ -33,9 +33,9 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-# For 0.7.6 (Title: Version v0.7.6 Released)
+# For 0.7.7 (Title: Version v0.7.7 Released)
 
-This is release v0.7.6 of Promregator. With this release the following changes are provided:
+This is release v0.7.7 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -44,8 +44,7 @@ none
 none
 
 ## Bug fixes
-* Specifying a target which did not have a fully-specified `orgName` while having enabled the new Caffeine Cache led to `NullPointerException`s (see also [pull request #172](https://github.com/promregator/promregator/pull/172)).
-* Patches of dependent libraries provided due to possible security concerns (Note: This is was done as preventive measure. There is no vulnerability known as of writing) (see also [issue #179](https://github.com/promregator/promregator/issue/179))
+none 
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
