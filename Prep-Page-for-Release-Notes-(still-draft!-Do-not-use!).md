@@ -22,6 +22,7 @@ none
 * The docker images created for 0.7.3 and 0.7.4 had installed a mixture of OpenJDK8 and OpenJDK11. This leads to a failure on startup when using usual start parameters (see also [issue #169](https://github.com/promregator/promregator/issues/169)).
 * Specifying a target which did not have a fully-specified `orgName` while having enabled the new Caffeine Cache led to `NullPointerException`s (see also [pull request #172](https://github.com/promregator/promregator/pull/172)).
 * Applications which have malformed metric documents may cause the scraping to fail with a NullPointerException. The coding has been made more robust to handle this (see also [pull request #175](https://github.com/promregator/promregator/issues/175)).
+* Patches of dependent libraries provided due to possible security concerns (Note: This is was done as preventive measure. There is no vulnerability known as of writing) (see also [issue #179](https://github.com/promregator/promregator/issue/179))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -44,6 +45,7 @@ none
 
 ## Bug fixes
 * Specifying a target which did not have a fully-specified `orgName` while having enabled the new Caffeine Cache led to `NullPointerException`s (see also [pull request #172](https://github.com/promregator/promregator/pull/172)).
+* Patches of dependent libraries provided due to possible security concerns (Note: This is was done as preventive measure. There is no vulnerability known as of writing) (see also [issue #179](https://github.com/promregator/promregator/issue/179))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
