@@ -33,9 +33,9 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-# For 0.7.7 (Title: Version v0.7.7 Released)
+# For 0.7.8 (Title: Version v0.7.8 Released)
 
-This is release v0.7.7 of Promregator. With this release the following changes are provided:
+This is release v0.7.8 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -44,8 +44,7 @@ none
 none
 
 ## Bug fixes
-* Included newer version of Cloud Foundry Java Client Library, incorporating additional security bug fixes (Note: This is was done as preventive measure. There is no vulnerability known as of writing) (see also [issue #183](https://github.com/promregator/promregator/issues/183))
-* Included newer version of Coffeine Library, Netty Library, JSON Sanitizer and Jackson Databind, incorporating additional security bug fixes (Note: This is was done as preventive measure. There is no vulnerability known as of writing)
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
