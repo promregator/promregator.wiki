@@ -45,6 +45,7 @@ none
 
 ## Bug fixes
 * Included newer version of Cloud Foundry Java Client Library, incorporating additional security bug fixes (Note: This is was done as preventive measure. There is no vulnerability known as of writing) (see also [issue #183](https://github.com/promregator/promregator/issues/183))
+* Included newer version of Coffeine Library, Netty Library and Jackson Databind, incorporating additional security bug fixes (Note: This is was done as preventive measure. There is no vulnerability known as of writing)
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
