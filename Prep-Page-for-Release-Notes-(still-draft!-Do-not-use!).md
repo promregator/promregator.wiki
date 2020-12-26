@@ -8,6 +8,7 @@ none
 ## Good-To-Know Information / New Features
 * Many versions of dependent libraries have received minor version bumps such as spring-boot (from 2.2 to 2.4), guava, CloudFoundry Client Library (see also [issue #192](https://github.com/promregator/promregator/issues/192)).
 * Unit tests have been upgraded from Junit4 to Junit5 (see also [issue #193](https://github.com/promregator/promregator/issues/193)).
+* Build environment is running on OpenJDK 14 now. Various infrastructure components had to be upgraded as well (e.g. upgrade to Ubuntu docker image 20.04). Root cause of it was that SonarQube has announced dropping support for JDK8-based build environments starting January 2021. 
 
 ## Bug fixes
 * Bumping of spring-boot version, cf-client-library and reactor-netty version with the aim to fix a file descriptor leakage (see also [issue #188](https://github.com/promregator/promregator/issues/188)).
@@ -30,6 +31,7 @@ none
 
 ## Good-To-Know Information / New Features
 * Many versions of dependent libraries have received minor version bumps such as spring-boot (from 2.2 to 2.4), guava, CloudFoundry Client Library (see also [issue #192](https://github.com/promregator/promregator/issues/192)).
+* Build environment is running on OpenJDK 14 now. Various infrastructure components had to be upgraded as well (e.g. upgrade to Ubuntu docker image 20.04). Root cause of it was that SonarQube has announced dropping support for JDK8-based build environments starting January 2021. 
 
 ## Bug fixes
 none 
