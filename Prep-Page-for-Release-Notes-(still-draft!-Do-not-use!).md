@@ -22,9 +22,9 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-# For 0.8.3 (Title: Version v0.8.3 Released)
+# For 0.8.4 (Title: Version v0.8.4 Released)
 
-This is release v0.8.3 of Promregator. With this release the following changes are provided:
+This is release v0.8.4 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
