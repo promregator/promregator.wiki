@@ -7,7 +7,7 @@ none
 
 ## Good-To-Know Information / New Features
 * Many versions of dependent libraries have received minor version bumps such as spring-boot (from 2.2 to 2.4), guava, CloudFoundry Client Library (see also [issue #192](https://github.com/promregator/promregator/issues/192)).
-* Unit tests have been upgrade from Junit4 to Junit5 (see also [issue #193](https://github.com/promregator/promregator/issues/193)).
+* Unit tests have been upgraded from Junit4 to Junit5 (see also [issue #193](https://github.com/promregator/promregator/issues/193)).
 
 ## Bug fixes
 * Bumping of spring-boot version, cf-client-library and reactor-netty version with the aim to fix a file descriptor leakage (see also [issue #188](https://github.com/promregator/promregator/issues/188)).
