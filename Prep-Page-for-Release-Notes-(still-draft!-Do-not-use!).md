@@ -22,16 +22,15 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-# For 0.8.5 (Title: Version v0.8.5 Released)
+# For 0.8.6 (Title: Version v0.8.6 Released)
 
-This is release v0.8.5 of Promregator. With this release the following changes are provided:
+This is release v0.8.6 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
 
 ## Good-To-Know Information / New Features
-* Many versions of dependent libraries have received minor version bumps such as spring-boot (from 2.2 to 2.4), guava, CloudFoundry Client Library (see also [issue #192](https://github.com/promregator/promregator/issues/192)).
-* Build environment is running on OpenJDK 14 now. Various infrastructure components had to be upgraded as well (e.g. upgrade to Ubuntu docker image 20.04). Root cause of it was that SonarQube has announced dropping support for JDK8-based build environments starting January 2021. 
+none
 
 ## Bug fixes
 none 
