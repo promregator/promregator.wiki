@@ -6,6 +6,7 @@ This is release v0.9.0 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
+* Support for cf-for-k8s annotations using CF API 7 interfaces (see also [issue #196](https://github.com/promregator/promregator/pulls/196))
 * Many versions of dependent libraries have received minor version bumps such as spring-boot (from 2.2 to 2.4), guava, CloudFoundry Client Library (see also [issue #192](https://github.com/promregator/promregator/issues/192)).
 * Unit tests have been upgraded from Junit4 to Junit5 (see also [issue #193](https://github.com/promregator/promregator/issues/193)).
 * Build environment is running on OpenJDK 14 now. Various infrastructure components had to be upgraded as well (e.g. upgrade to Ubuntu docker image 20.04). Root cause of it was that SonarQube has announced dropping support for JDK8-based build environments starting January 2021. 
