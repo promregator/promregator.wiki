@@ -9,7 +9,7 @@ none
 none
 
 ## Bug fixes
-none
+* Bumping of dependent libraries (see also [#199](https://github.com/promregator/promregator/pull/199)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -32,8 +32,7 @@ none
 none
 
 ## Bug fixes
-none
-
+* Bumping of dependent libraries (see also [#199](https://github.com/promregator/promregator/pull/199)).
 ## Delivery
 This release of Promregator is delivered via the following channels:
 
