@@ -9,7 +9,10 @@ none
 none
 
 ## Bug fixes
+* Applications without route assigned may cause a NullPointerException to occur (see also [#203](https://github.com/promregator/promregator/pull/203)).
 * Bumping of dependent libraries (see also [#199](https://github.com/promregator/promregator/pull/199)).
+* Bumping of dependent libraries (see also [#204](https://github.com/promregator/promregator/pull/204)).
+
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -32,7 +35,10 @@ none
 none
 
 ## Bug fixes
+* Applications without route assigned may cause a NullPointerException to occur (see also [#203](https://github.com/promregator/promregator/pull/203)).
 * Bumping of dependent libraries (see also [#199](https://github.com/promregator/promregator/pull/199)).
+* Bumping of dependent libraries (see also [#204](https://github.com/promregator/promregator/pull/204)).
+
 ## Delivery
 This release of Promregator is delivered via the following channels:
 
