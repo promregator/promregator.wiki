@@ -24,9 +24,9 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.9.1 (Title: Version v0.9.1 Released)
+# For 0.9.2 (Title: Version v0.9.2 Released)
 
-This is release v0.9.1 of Promregator. With this release the following changes are provided:
+This is release v0.9.2 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -35,9 +35,7 @@ none
 none
 
 ## Bug fixes
-* Applications without route assigned may cause a NullPointerException to occur (see also [#203](https://github.com/promregator/promregator/pull/203)).
-* Bumping of dependent libraries (see also [#199](https://github.com/promregator/promregator/pull/199)).
-* Bumping of dependent libraries (see also [#204](https://github.com/promregator/promregator/pull/204)).
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
