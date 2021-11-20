@@ -14,6 +14,7 @@ none
 * Bumping of dependent libraries (see also [#199](https://github.com/promregator/promregator/pull/199)).
 * Bumping of dependent libraries (see also [#204](https://github.com/promregator/promregator/pull/204)).
 * Bumping of dependent libraries (see also [#212](https://github.com/promregator/promregator/pull/212)).
+* Bumping of dependent libraries (see also [#213](https://github.com/promregator/promregator/pull/213)).
 
 
 ## Delivery
