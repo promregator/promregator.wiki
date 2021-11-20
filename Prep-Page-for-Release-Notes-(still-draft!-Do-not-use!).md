@@ -6,7 +6,7 @@ This is release v0.10.0 of Promregator. With this release the following changes 
 none
 
 ## Good-To-Know Information / New Features
-* Providing support for certificate-based authentication at OAuth2 authentication server for JWT-based outbound authentication at scraping targets (see also [#206](https://github.com/promregator/promregator/pull/206)).
+* New Authenticator `OAuth2XSUAACertificate`: Providing support for certificate-based authentication at OAuth2 authentication server for JWT-based outbound authentication at scraping targets (see also [#206](https://github.com/promregator/promregator/pull/206)).
 * Refactoring of basic-authentication-based authentication at OAuth2 authentication server for JWT-based outbound authentication at scraping targets (see also [#206](https://github.com/promregator/promregator/pull/206)). Note that this caused deprecation of Authenticator `OAuth2XSUAA`. Use the new Authenticator `OAuth2XSUAABasic` for more clarity instead.
 
 ## Bug fixes
