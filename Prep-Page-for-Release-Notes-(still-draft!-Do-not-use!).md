@@ -12,6 +12,7 @@ none
 * Bumping to newer spring-boot library version
 * Bumping to newer json-sanitizer library version
 * Bumping to newer token-client library version
+* Bumping to newer cf-client-library library version
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -33,7 +34,8 @@ none
 none
 
 ## Bug fixes
-none
+* Bumping to newer cf-client-library library version ([#218](https://github.com/promregator/promregator/issues/218))
+
 
 
 ## Delivery
@@ -57,7 +59,7 @@ none
 none
 
 ## Bug fixes
-none
+* Bumping to newer cf-client-library library version ([#218](https://github.com/promregator/promregator/issues/218))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
