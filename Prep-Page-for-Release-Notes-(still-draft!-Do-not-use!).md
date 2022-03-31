@@ -61,7 +61,7 @@ none
 
 ## Bug fixes
 * Bumping spring-boot to version 2.6.6 ([#219](https://github.com/promregator/promregator/issues/219)). This is a minor version change.
-* Bumping 
+* Bumping cloudfoundry client library (side effect of [#219](https://github.com/promregator/promregator/issues/219))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
