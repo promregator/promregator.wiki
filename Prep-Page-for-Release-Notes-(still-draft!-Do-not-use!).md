@@ -36,7 +36,7 @@ none
 * Bumping to newer spring-boot library version
 * Bumping to newer json-sanitizer library version
 * Bumping to newer token-client library version
-* Bumping to spring-boot version 2.6.6 ([#219](https://github.com/promregator/promregator/issues/219))
+* Bumping spring-boot to version 2.6.6 ([#219](https://github.com/promregator/promregator/issues/219))
 
 
 ## Delivery
@@ -60,7 +60,8 @@ none
 none
 
 ## Bug fixes
-* Bumping to spring-boot version 2.6.6 ([#219](https://github.com/promregator/promregator/issues/219)). This is a minor version change.
+* Bumping spring-boot to version 2.6.6 ([#219](https://github.com/promregator/promregator/issues/219)). This is a minor version change.
+* Bumping 
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
