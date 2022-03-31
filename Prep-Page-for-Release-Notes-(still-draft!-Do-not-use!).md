@@ -46,9 +46,9 @@ This release of Promregator is delivered via the following channels:
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
 
-# For 0.9.2 (Title: Version v0.9.2 Released)
+# For 0.9.3 (Title: Version v0.9.3 Released)
 
-This is release v0.9.2 of Promregator. With this release the following changes are provided:
+This is release v0.9.3 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 none
@@ -57,8 +57,7 @@ none
 none
 
 ## Bug fixes
-* Bumping spring-boot to version 2.6.6 ([#219](https://github.com/promregator/promregator/issues/219)). This is a minor version change.
-* Bumping cloudfoundry client library (side effect of [#219](https://github.com/promregator/promregator/issues/219))
+none
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
