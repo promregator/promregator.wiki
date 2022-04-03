@@ -6,7 +6,7 @@ This is release v0.11.0 of Promregator. With this release the following changes 
 none
 
 ## Good-To-Know Information / New Features
-none
+* Permit usage of Ory oathkeeper in front of targets by introducing new target configuration option `overrideRouteAndPath` ([#215](https://github.com/promregator/promregator/issues/215)/[#216](https://github.com/promregator/promregator/pull/216))
 
 ## Bug fixes
 * Bumping to newer spring-boot library version
