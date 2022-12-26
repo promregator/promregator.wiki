@@ -1,4 +1,4 @@
-This page describes activities performed for the simplification process to head towards a version 1 of Promregator.
+This page describes activities performed for the simplification process to head towards a version 2 of Promregator.
 
 # Organizational Stuff
 
@@ -12,7 +12,7 @@ The base point from where `simplifiedProm` forked off from `master` is marked wi
 
 ## Rules on Double Maintenance
 
-Corrections, which are made in v0.7 (current maintenance codeline), must be double maintained to:
+Corrections, which are made in v0.7 (current maintenance codeline) and later, must be double maintained to:
 
 1. `master`
 2. `simplifiedProm`
