@@ -9,6 +9,7 @@ none
 * Permit usage of Ory oathkeeper in front of targets by introducing new target configuration option `overrideRouteAndPath` ([#215](https://github.com/promregator/promregator/issues/215)/[#216](https://github.com/promregator/promregator/pull/216))
 
 ## Bug fixes
+* Fixed a performance bug, which may have led to unnecessary requests to CFCC endpoints, if multiple pages are possible for the endpoint ([dc101ff985639395a7202ab3c1805dfa20e9f1ac](https://github.com/promregator/promregator/commit/027d3c30021e454124380e759b3c296bfa883740)/[027d3c30021e454124380e759b3c296bfa883740](https://github.com/promregator/promregator/commit/027d3c30021e454124380e759b3c296bfa883740))
 * Bumping to newer spring-boot library version
 * Bumping to newer spring-cloud library version
 * Bumping to newer json-sanitizer library version
