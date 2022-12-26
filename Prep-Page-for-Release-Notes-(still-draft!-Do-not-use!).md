@@ -10,6 +10,7 @@ none
 
 ## Bug fixes
 * Bumping to newer spring-boot library version
+* Bumping to newer spring-cloud library version
 * Bumping to newer json-sanitizer library version
 * Bumping to newer token-client library version
 * Bumping to newer cf-client-library library version
