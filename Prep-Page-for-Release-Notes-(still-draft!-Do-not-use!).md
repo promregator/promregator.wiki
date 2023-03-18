@@ -6,11 +6,15 @@ This is release v1.0.1 of Promregator. With this release the following changes a
 none
 
 ## Good-To-Know Information / New Features
-none
+none 
 
 ## Bug fixes
 * Promregator's metrics endpoint did not delivery data anymore ([#233](https://github.com/promregator/promregator/issues/233)).
 * OpenMetrics Clients may provide an unspecified version identifier (e.g. `0.0.1`) in their Content Type header, which Promregator ignored (and prevented scraping). Promregator becomes more fault-tolerant but reports a warning ([#214](https://github.com/promregator/promregator/issues/214)).
+* Bumping to newer spring-boot library version
+* Bumping to newer spring-cloud library version
+* Bumping to newer token-client library version
+* Bumping to newer cf-client-library library version
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
