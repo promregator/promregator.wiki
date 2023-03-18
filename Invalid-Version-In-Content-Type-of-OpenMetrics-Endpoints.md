@@ -40,6 +40,12 @@ It will *assume* that the client has meant to send version identifier 1.0.0. Thi
 
 Until the issue is fixed at your Prometheus' client library and you were able bump to that version, you may disable the warning in your Promregator's log files as outlined in the warning message.
 
+# Fixes in Client Libraries
+* Java Client: https://github.com/prometheus/client_java/issues/702
+* Spring-Boot (Java): https://github.com/spring-projects/spring-boot/issues/28130
+* Python Client: https://github.com/prometheus/client_python/issues/901
+
+
 # References:
 * https://github.com/prometheus/client_java/issues/702#issuecomment-932045566
 * https://github.com/promregator/promregator/issues/214
