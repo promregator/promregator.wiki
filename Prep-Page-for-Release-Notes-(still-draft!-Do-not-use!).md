@@ -10,6 +10,7 @@ none
 
 ## Bug fixes
 * Promregator's metrics endpoint did not delivery data anymore ([#233](https://github.com/promregator/promregator/issues/233)).
+* OpenMetrics Clients may provide an unspecified version identifier (e.g. `0.0.1`) in their Content Type header, which Promregator ignored (and prevented scraping). Promregator becomes more fault-tolerant but reports a warning ([#214](https://github.com/promregator/promregator/issues/214)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
