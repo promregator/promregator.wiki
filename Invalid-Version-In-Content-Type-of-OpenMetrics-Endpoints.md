@@ -22,7 +22,11 @@ Apparently, there are some clients out there, which think that they should be re
 Promregator tries to remain fault-tolerant in this direction: It will write a warning into its logs reading along the lines of 
 
 ```
-The implementation at https://example.bogus and instance 5 returned an invalid content type by specifying an invalid version identifier 0.0.42 of the OpenMetric format. Promregator is guessing that you mean version 1.0.0. Please fix your Prometheus client library! You may silence this warning message by setting the log level of class org.cloudfoundry.promregator.fetcher.CFMetricsFetcher.wrongVersion to ERROR.
+The implementation at https://example.bogus and instance 5 returned an invalid content type 
+by specifying an invalid version identifier 0.0.42 of the OpenMetric format. Promregator 
+is guessing that you mean version 1.0.0. Please fix your Prometheus client library! 
+You may silence this warning message by setting the log level of class 
+org.cloudfoundry.promregator.fetcher.CFMetricsFetcher.wrongVersion to ERROR.
 ```
 
 It will *assume* that the client has meant to send version identifier 1.0.0. This may cause issues in the future, if a new version of the specification is provided.
