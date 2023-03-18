@@ -35,6 +35,7 @@ It will *assume* that the client has meant to send version identifier 1.0.0. Thi
 2. In case that there is no fixed version available, check the bug tracker / issue management tool of your Prometheus' client library. Perhaps the issue is already known but not fixed yet. Report there that you are also affected from this issue.
 3. In case the issue is not known to the Prometheus' client library yet, create a new bug report for them. Refer to this page to help you explaining what is wrong. Ask them to fix it on next occasion.
 
+# How to Prevent Log Flooding
 
 Until the issue is fixed at your Prometheus' client library and you were able bump to that version, you may disable the warning in your Promregator's log files by setting the log level of logger named `org.cloudfoundry.promregator.fetcher.CFMetricsFetcher.wrongVersion` to ERROR.
 
