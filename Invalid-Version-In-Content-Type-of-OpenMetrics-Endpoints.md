@@ -46,6 +46,6 @@ Until the issue is fixed at your Prometheus' client library and you were able bu
 * Python Client: https://github.com/prometheus/client_python/issues/901
 
 
-# References:
+# Further References
 * https://github.com/prometheus/client_java/issues/702#issuecomment-932045566
 * https://github.com/promregator/promregator/issues/214
