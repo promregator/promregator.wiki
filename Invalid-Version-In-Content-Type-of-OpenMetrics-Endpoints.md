@@ -1,5 +1,5 @@
 # Background
-With the advent of the OpenMetrics format, a new Content Type for metric scraping has been introduced to the Prometheus world.
+With the advent of the OpenMetrics format, a new Content Type for scraping metrics has been introduced to the Prometheus world.
 In old times, there was only the Content Type 
 
 ```
@@ -15,7 +15,7 @@ Note the version number here reads `1.0.0`. The [OpenMetrics Specification](http
 
 # The Problem 
 
-Apparently, there are some clients out there, which think that they should be returning a content type which contains the version identifier of `0.0.1`. That is wrong.
+Apparently, due to an [initial bug at Prometheus](https://github.com/prometheus/prometheus/issues/9430), there are some clients out there, which think that they should return a content type which contains the version identifier of `0.0.1`. That is wrong.
 
 # Reaction of Promregator
 
@@ -24,9 +24,7 @@ Promregator tries to remain fault-tolerant in this direction: It will write a wa
 ```
 The implementation at https://example.bogus and instance 5 returned an invalid content type 
 by specifying an invalid version identifier 0.0.42 of the OpenMetric format. Promregator 
-is guessing that you mean version 1.0.0. Please fix your Prometheus client library! 
-You may silence this warning message by setting the log level of class 
-org.cloudfoundry.promregator.fetcher.CFMetricsFetcher.wrongVersion to ERROR.
+is guessing that you mean version 1.0.0. Please fix your Prometheus client library!
 ```
 
 It will *assume* that the client has meant to send version identifier 1.0.0. This may cause issues in the future, if a new version of the specification is provided.
@@ -38,7 +36,7 @@ It will *assume* that the client has meant to send version identifier 1.0.0. Thi
 3. In case the issue is not known to the Prometheus' client library yet, create a new bug report for them. Refer to this page to help you explaining what is wrong. Ask them to fix it on next occasion.
 
 
-Until the issue is fixed at your Prometheus' client library and you were able bump to that version, you may disable the warning in your Promregator's log files as outlined in the warning message.
+Until the issue is fixed at your Prometheus' client library and you were able bump to that version, you may disable the warning in your Promregator's log files by setting the log level of logger named `org.cloudfoundry.promregator.fetcher.CFMetricsFetcher.wrongVersion` to ERROR.
 
 # Fixes in Client Libraries
 * Java Client: https://github.com/prometheus/client_java/issues/702
