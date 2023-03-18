@@ -9,7 +9,7 @@ none
 none
 
 ## Bug fixes
-* Promregator's metrics endpoint did not delivery data anymore (Issue [#233](https://github.com/promregator/promregator/issues/233)).
+* Promregator's metrics endpoint did not delivery data anymore ([#233](https://github.com/promregator/promregator/issues/233)).
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
