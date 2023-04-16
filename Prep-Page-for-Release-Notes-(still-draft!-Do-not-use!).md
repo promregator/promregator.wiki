@@ -9,7 +9,7 @@ This is release v1.1.0 of Promregator. With this release the following changes a
 * Adding feature by setting `promregator.metrics.labelNamePrefix` which permits prefixing label names of internal metrics ([#235](https://github.com/promregator/promregator/issues/235)). This resolves a potential collision of label names in HA Setup Mode.
 
 ## Bug fixes
-none
+* Bumping various libraries to most recent versions
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
