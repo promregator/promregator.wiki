@@ -7,6 +7,7 @@ This is release v1.2.0 of Promregator. With this release the following changes a
 
 ## Good-To-Know Information / New Features
 * Bumping token-client library (XSUAA Token Integration) to 3.1.3
+* Bumping spring-boot to 3.1.3
 
 ## Bug fixes
 * none
