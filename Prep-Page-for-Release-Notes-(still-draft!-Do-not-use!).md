@@ -9,6 +9,7 @@ This is release v1.2.0 of Promregator. With this release the following changes a
 * Bumping token-client library (XSUAA Token Integration) to 3.1.3
 * Bumping spring-boot to 3.1.3
 * Bumping spring-cloud to 2022.0.4
+* Metrics Fetcher migrated from Apache HTTP Client 4 to 5. Token-client library (XSUAA Token Integration) still runs with Apache HTTP Client 4.
 
 ## Bug fixes
 * none
