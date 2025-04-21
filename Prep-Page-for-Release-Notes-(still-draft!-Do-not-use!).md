@@ -35,6 +35,7 @@ This is release v1.1.4 of Promregator. With this release the following changes a
 * Bumping spring-boot to 3.3.10
 * Bumping spring-cloud to 2023.0.5
 * Metrics Fetcher migrated from Apache HTTP Client 4 to 5. Token-client library (XSUAA Token Integration) still runs with Apache HTTP Client 4.
+* Upgrade docker image to JDK 21. Compiling still takes place on JDK 17 for compatibility reasons.
 
 ## Bug fixes
 * Paging issue on processes and routes fixed (Issue [#232](https://github.com/promregator/promregator/issues/232)). In case of many applications (50+) to be scraped, this may make Promregator suddenly fail after some time. Special thanks goes to @braunsonm.
