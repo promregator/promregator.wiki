@@ -6,9 +6,9 @@ This is release v1.2.0 of Promregator. With this release the following changes a
 * none
 
 ## Good-To-Know Information / New Features
-* Bumping token-client library (XSUAA Token Integration) to 3.1.3
-* Bumping spring-boot to 3.1.3
-* Bumping spring-cloud to 2022.0.4
+* Bumping token-client library (XSUAA Token Integration) to 2.17.5
+* Bumping spring-boot to 3.3.10
+* Bumping spring-cloud to 2023.0.5
 * Metrics Fetcher migrated from Apache HTTP Client 4 to 5. Token-client library (XSUAA Token Integration) still runs with Apache HTTP Client 4.
 
 ## Bug fixes
@@ -31,10 +31,13 @@ This is release v1.1.4 of Promregator. With this release the following changes a
 * none
 
 ## Good-To-Know Information / New Features
-* none
+* Bumping token-client library (XSUAA Token Integration) to 2.17.5
+* Bumping spring-boot to 3.3.10
+* Bumping spring-cloud to 2023.0.5
+* Metrics Fetcher migrated from Apache HTTP Client 4 to 5. Token-client library (XSUAA Token Integration) still runs with Apache HTTP Client 4.
 
 ## Bug fixes
-* none
+* Paging issue on processes and routes fixed (Issue [#232](https://github.com/promregator/promregator/issues/232)). In case of many applications (50+) to be scraped, this may make Promregator suddenly fail after some time. Special thanks goes to @braunsonm.
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
