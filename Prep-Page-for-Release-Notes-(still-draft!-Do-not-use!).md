@@ -20,7 +20,7 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums.json". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-# For 1.1.6 (Title: Version v1.1.5 Released)
+# For 1.1.6 (Title: Version v1.1.6 Released)
 
 This is release v1.1.6 of Promregator. With this release the following changes are provided:
 
