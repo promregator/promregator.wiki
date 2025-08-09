@@ -31,7 +31,7 @@ This is release v1.1.5 of Promregator. With this release the following changes a
 * none
 
 ## Bug fixes
-* none
+* Local workaround/hack for the issue of https://github.com/cloudfoundry/cf-java-client/issues/1146 ([#222](https://github.com/promregator/promregator/issues/222))
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
