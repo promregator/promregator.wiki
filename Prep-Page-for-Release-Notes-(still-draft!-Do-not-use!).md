@@ -3,7 +3,7 @@
 This is release v1.2.0 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
-* none
+* Due to the execution of [deprecation of openjdk release docker images](https://github.com/docker-library/openjdk/issues/505), promregator had to migrate to another release basis (sapmachine). As a side effect, this changed the group id and user id of the promregator in the image (cf. [013c9a093266dccae27e22859dc77cabbed8f461](https://github.com/promregator/promregator/commit/013c9a093266dccae27e22859dc77cabbed8f461))! This does not have any effect on the jar-binary delivery.
 
 ## Good-To-Know Information / New Features
 * none
@@ -25,7 +25,7 @@ You may verify the consistency of your download using the hash values/checksums 
 This is release v1.1.6 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
-* none
+* Due to the execution of [deprecation of openjdk release docker images](https://github.com/docker-library/openjdk/issues/505), promregator had to migrate to another release basis (sapmachine). As a side effect, this changed the group id and user id of the promregator in the image (cf. [013c9a093266dccae27e22859dc77cabbed8f461](https://github.com/promregator/promregator/commit/013c9a093266dccae27e22859dc77cabbed8f461))! As the previous image is no longer available, also all releases in maintenance need to be adjusted as well. The change has no effect on the jar-binary delivery.
 
 ## Good-To-Know Information / New Features
 * none
@@ -47,7 +47,8 @@ You may verify the consistency of your download using the hash values/checksums 
 This is release v1.0.2 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
-none
+* Due to the execution of [deprecation of openjdk release docker images](https://github.com/docker-library/openjdk/issues/505), promregator had to migrate to another release basis (sapmachine). As a side effect, this changed the group id and user id of the promregator in the image (cf. [013c9a093266dccae27e22859dc77cabbed8f461](https://github.com/promregator/promregator/commit/013c9a093266dccae27e22859dc77cabbed8f461))! As the previous image is no longer available, also all releases in maintenance need to be adjusted as well. The change has no effect on the jar-binary delivery.
+
 
 ## Good-To-Know Information / New Features
 none 
