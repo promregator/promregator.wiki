@@ -28,7 +28,8 @@ This is release v1.1.7 of Promregator. With this release the following changes a
 * none
 
 ## Good-To-Know Information / New Features
-* none
+* Bumping of spring-boot to 3.5.9
+* Bumping of spring-cloud to 2025.0.1
 
 ## Bug fixes
 * none
