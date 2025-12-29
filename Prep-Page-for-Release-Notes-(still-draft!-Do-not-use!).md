@@ -9,7 +9,7 @@ This is release v1.2.0 of Promregator. With this release the following changes a
 * none
 
 ## Bug fixes
-* none
+* Inclusion of sustainable fix for issue [#222](https://github.com/promregator/promregator/issues/222) that was provided by [cloudfoundry/cf-java-client#1146](https://github.com/cloudfoundry/cf-java-client/issues/1146) with [version 5.15.0](https://github.com/cloudfoundry/cf-java-client/commit/6aaaa9033c40e2c62ff38d9cd21acf7eee3f454e). The associated workaround was removed.
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
@@ -31,7 +31,7 @@ This is release v1.1.6 of Promregator. With this release the following changes a
 * none
 
 ## Bug fixes
-* none
+* Inclusion of sustainable fix for issue [#222](https://github.com/promregator/promregator/issues/222) that was provided by [cloudfoundry/cf-java-client#1146](https://github.com/cloudfoundry/cf-java-client/issues/1146) with [version 5.15.0](https://github.com/cloudfoundry/cf-java-client/commit/6aaaa9033c40e2c62ff38d9cd21acf7eee3f454e). The associated workaround was removed.
 
 ## Delivery
 This release of Promregator is delivered via the following channels:
