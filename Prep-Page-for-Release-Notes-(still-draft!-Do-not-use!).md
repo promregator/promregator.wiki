@@ -20,16 +20,15 @@ This release of Promregator is delivered via the following channels:
 
 You may verify the consistency of your download using the hash values/checksums provided in the attached file ending with ".hashsums.json". Signatures using GPG are also available on Maven Central. All signatures are signed using [Promregator's official signing key](https://github.com/promregator/promregator/wiki/Official-Public-Key-of-Promregator).
 
-# For 1.1.7 (Title: Version v1.1.7 Released)
+# For 1.1.8 (Title: Version v1.1.8 Released)
 
-This is release v1.1.7 of Promregator. With this release the following changes are provided:
+This is release v1.1.8 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
 * none
 
 ## Good-To-Know Information / New Features
-* Bumping of spring-boot to 3.5.9
-* Bumping of spring-cloud to 2025.0.1
+* none
 
 ## Bug fixes
 * none
