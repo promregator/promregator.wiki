@@ -4,6 +4,27 @@ This is release v1.2.0 of Promregator. With this release the following changes a
 
 ## Must-Know Information
 * Due to the execution of [deprecation of openjdk release docker images](https://github.com/docker-library/openjdk/issues/505), promregator had to migrate to another release basis (sapmachine). As a side effect, this changed the group id and user id of the promregator in the image (cf. [013c9a093266dccae27e22859dc77cabbed8f461](https://github.com/promregator/promregator/commit/013c9a093266dccae27e22859dc77cabbed8f461))! This does not have any effect on the jar-binary delivery.
+* 1.2.0 comes based on spring-boot 4.1 whereas 1.1.x is still on the (in the meantime deprecated) spring-boot 3.5 train. 
+  The migration has a side-effect that in some cases you may encounter the error message
+
+  ```
+  ***************************
+  APPLICATION FAILED TO START
+  ***************************
+  
+  Description:
+  
+  No spring.config.import property has been defined
+  
+  Action:
+  
+  Add a spring.config.import=configserver: property to your configuration.
+  If configuration is not required add spring.config.import=optional:configserver: instead.
+  To disable this check, set spring.cloud.config.enabled=false or 
+  spring.cloud.config.import-check.enabled=false.
+  ```
+  for example, if you have overwritten `spring.config.name`. This is caused by the new way of integrating Sping Cloud Config. The recommended workaround for this case is to set `spring.cloud.config.import-check.enabled` to `false`.
+
 
 ## Good-To-Know Information / New Features
 * none
