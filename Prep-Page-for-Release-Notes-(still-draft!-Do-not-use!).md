@@ -3,9 +3,8 @@
 This is release v1.2.0 of Promregator. With this release the following changes are provided:
 
 ## Must-Know Information
-* Due to the execution of [deprecation of openjdk release docker images](https://github.com/docker-library/openjdk/issues/505), promregator had to migrate to another release basis (sapmachine). As a side effect, this changed the group id and user id of the promregator in the image (cf. [013c9a093266dccae27e22859dc77cabbed8f461](https://github.com/promregator/promregator/commit/013c9a093266dccae27e22859dc77cabbed8f461))! This does not have any effect on the jar-binary delivery.
-* 1.2.0 comes based on spring-boot 4.1 whereas 1.1.x is still on the (in the meantime deprecated) spring-boot 3.5 train. 
-  The migration has a side-effect that in some cases you may encounter the error message
+* Due to the [deprecation of openjdk release docker images](https://github.com/docker-library/openjdk/issues/505), promregator had to migrate to another release basis (sapmachine). As a side effect, this changed the user and group ids of the promregator files in the docker image (cf. [013c9a093266dccae27e22859dc77cabbed8f461](https://github.com/promregator/promregator/commit/013c9a093266dccae27e22859dc77cabbed8f461))! If you have enhanced the docker image, this may have impact on your docker build process as well. If you use the jar-binary only, you are not affected.
+* 1.2.0 comes based on spring-boot 4.1 whereas 1.1.x is still on the (in the meantime deprecated) spring-boot 3.5 train. Integration with Spring Cloud Config has changed significantly. In certain cases, we have observed the following error message to appear:
 
   ```
   ***************************
@@ -23,8 +22,7 @@ This is release v1.2.0 of Promregator. With this release the following changes a
   To disable this check, set spring.cloud.config.enabled=false or 
   spring.cloud.config.import-check.enabled=false.
   ```
-  for example, if you have overwritten `spring.config.name`. This is caused by the new way of integrating Sping Cloud Config. The recommended workaround for this case is to set `spring.cloud.config.import-check.enabled` to `false`.
-
+  Since 1.2.0-rc2, promregator provides a deviating default for `spring.cloud.config.import-check.enabled` setting it to `false`. You want to have Spring Cloud Config support, you may need to reset this to `true` again.
 
 ## Good-To-Know Information / New Features
 * none
